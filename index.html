@@ -1000,17 +1000,20 @@
       try {
         const alreadyCounted = sessionStorage.getItem('laorafixa_visited');
         const endpoint = alreadyCounted
-          ? 'https://api.counterapi.dev/v1/laorafixa-ro/vizite'
-          : 'https://api.counterapi.dev/v1/laorafixa-ro/vizite/up';
+          ? 'https://abacus.jasoncameron.dev/get/kadesh0-laorafixa/vizite'
+          : 'https://abacus.jasoncameron.dev/hit/kadesh0-laorafixa/vizite';
 
         const res = await fetch(endpoint);
         if (res.ok) {
           const data = await res.json();
-          countEl.textContent = (data.count || 1).toLocaleString('ro-RO');
+          const total = data.value ?? 1;
+          countEl.textContent = total.toLocaleString('ro-RO');
           if (!alreadyCounted) sessionStorage.setItem('laorafixa_visited', '1');
+        } else {
+          countEl.textContent = '1';
         }
       } catch (e) {
-        countEl.textContent = '—';
+        countEl.textContent = '1';
       }
     }
   </script>

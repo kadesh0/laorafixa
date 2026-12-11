@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaOraFixă.ro — Actualitatea verificată, la oră fixă</title>
+  <meta name="description" content="LaOraFixă.ro — Portal independent de știri din România și Europa. Sinteză jurnalistică actualizată automat la fiecare oră fixă." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petrol: {
+              950: '#091A1E',
+              900: '#0F292E',
+              800: '#163A41',
+              700: '#1F4E57',
+              100: '#E4EFF1',
+              50: '#F2F7F8'
+            },
+            terracotta: {
+              600: '#C24D2C',
+              500: '#D95D39',
+              100: '#FBECE8'
+            },
+            amberpulse: '#E8A838',
+            canvas: '#F8F9FA'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #F8F9FA; color: #1A202C; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .live-dot { animation: pulseDot 1.6s infinite ease-in-out; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta-500 selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-petrol-950 text-slate-300 text-xs border-b border-petrol-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
+      <div class="flex items-center space-x-4">
+        <span id="current-date" class="font-medium text-slate-200"></span>
+        <span class="hidden sm:inline text-petrol-700">|</span>
+        <span class="hidden sm:flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-amberpulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          București 14°C · Cluj 11°C · Iași 12°C
+        </span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="hidden md:inline text-slate-400">Ediția: <strong class="text-white">România &amp; UE</strong></span>
+        <button onclick="openLegalPage('editorial')" class="hover:text-white transition">Politică Editorială</button>
+        <button onclick="openNewsletterModal()" class="text-amberpulse hover:underline font-medium">Briefing Orar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="bg-petrol-900 text-white sticky top-0 z-40 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-20 flex items-center justify-between gap-4">
+        <!-- Brand Logo -->
+        <a href="#" onclick="resetView(event)" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-lg bg-terracotta-500 flex items-center justify-center shadow-inner group-hover:bg-terracotta-600 transition relative">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" stroke-width="2"></circle>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 7v5l3.5 2"></path>
+            </svg>
+            <span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amberpulse border-2 border-petrol-900"></span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1">
+              <span class="font-serif font-bold text-2xl sm:text-3xl tracking-tight text-white">LaOra<span class="text-terracotta-500">Fixă</span></span>
+              <span class="text-xs font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-petrol-800 text-amberpulse border border-petrol-700">.ro</span>
+            </div>
+            <p class="text-[11px] text-slate-300 hidden sm:block tracking-wide">Actualitatea verificată, la oră fixă</p>
+          </div>
+        </a>
+
+        <!-- Search & Live Actions -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Sync Status & Refresh -->
+          <div class="hidden lg:flex items-center gap-2 bg-petrol-950/60 border border-petrol-800 rounded-full px-3 py-1.5 text-xs text-slate-300">
+            <span id="sync-indicator" class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span id="sync-status-text">Se încarcă fluxul...</span>
+            <button onclick="manualRefreshNews()" id="refresh-btn" title="Verifică știri noi din stiri.json" class="ml-1 text-amberpulse hover:text-white transition flex items-center gap-1 font-medium">
+              <svg id="refresh-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+              Actualizează
+            </button>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative hidden md:block">
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Caută subiecte, instituții..."
+              oninput="handleSearch(this.value)"
+              class="bg-petrol-800/90 text-sm text-white placeholder-slate-400 pl-9 pr-4 py-2 rounded-full border border-petrol-700 focus:outline-none focus:border-amberpulse w-56 lg:w-64 transition"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
+
+          <!-- LIVE Stream Button -->
+          <button onclick="toggleLiveDrawer()" class="flex items-center gap-2 bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full shadow transition">
+            <span class="w-2 h-2 rounded-full bg-white live-dot"></span>
+            <span>FLUX LIVE</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Navigation Bar -->
+      <nav aria-label="Categorii știri" class="border-t border-petrol-800 flex items-center justify-between overflow-x-auto no-scrollbar py-2.5 gap-1">
+        <div id="category-tabs" class="flex items-center space-x-1 sm:space-x-2"></div>
+        <button onclick="toggleMobileSearch()" class="md:hidden p-1.5 text-slate-300 hover:text-white" aria-label="Caută">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        </button>
+      </nav>
+
+      <!-- Mobile Search Bar -->
+      <div id="mobile-search-bar" class="hidden pb-3 md:hidden">
+        <input
+          type="text"
+          placeholder="Caută în știrile LaOraFixă.ro..."
+          oninput="handleSearch(this.value)"
+          class="w-full bg-petrol-800 text-sm text-white placeholder-slate-400 px-4 py-2 rounded-lg border border-petrol-700 focus:outline-none focus:border-amberpulse"
+        />
+      </div>
+    </div>
+  </header>
+
+  <!-- Breaking News Ticker -->
+  <div id="breaking-bar" class="bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-3 overflow-hidden">
+      <span class="shrink-0 inline-flex items-center gap-1.5 bg-terracotta-100 text-terracotta-600 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+        <span class="w-1.5 h-1.5 rounded-full bg-terracotta-600 live-dot"></span>
+        Ultima Oră
+      </span>
+      <div class="overflow-hidden whitespace-nowrap flex-1">
+        <button id="breaking-ticker-btn" onclick="openBreakingArticle()" class="text-xs sm:text-sm font-medium text-slate-800 hover:text-terracotta-600 transition truncate block text-left w-full">
+          Se încarcă cele mai noi evoluții ale orei...
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Stream Drawer (Hidden by default) -->
+  <section id="live-drawer" class="hidden bg-petrol-950 text-white border-b border-petrol-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-terracotta-500 live-dot"></span>
+          <h2 class="font-serif text-lg sm:text-xl font-bold">LaOraFixă LIVE — Buletin Informativ &amp; Sinteză Orară</h2>
+        </div>
+        <button onclick="toggleLiveDrawer()" class="text-slate-400 hover:text-white text-sm flex items-center gap-1">
+          Închide
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+        <div class="lg:col-span-2 relative rounded-xl overflow-hidden bg-black aspect-video border border-petrol-800 shadow-lg">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80" alt="Studio LaOraFixă.ro" class="w-full h-full object-cover opacity-55">
+          <div class="absolute inset-0 bg-gradient-to-t from-petrol-950 via-transparent to-black/40 flex flex-col justify-between p-5">
+            <div class="flex items-center justify-between">
+              <span class="bg-terracotta-500 text-white text-xs font-bold px-2.5 py-1 rounded uppercase tracking-wider">Ediția Orei</span>
+              <span class="text-xs text-slate-300 bg-black/50 px-2.5 py-1 rounded">Flux Redacțional Automat</span>
+            </div>
+            <div>
+              <p class="text-amberpulse text-xs font-semibold uppercase tracking-wider mb-1">Actualizare continuă din surse oficiale</p>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Sinteza principalelor evenimente din România și Uniunea Europeană</h3>
+            </div>
+          </div>
+        </div>
+        <div class="bg-petrol-900/90 rounded-xl p-5 border border-petrol-800 space-y-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-amberpulse">Reperele ediției curente</h4>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li class="border-b border-petrol-800 pb-2.5">
+              <span class="text-xs text-slate-400 block">Actualizare la :00</span>
+              Top 5 știri verificate din fluxurile naționale și europene, sintetizate obiectiv.
+            </li>
+            <li class="border-b border-petrol-800 pb-2.5">
+              <span class="text-xs text-slate-400 block">Fără clickbait</span>
+              Informații structurate clar, cu menționarea transparentă a sursei primare.
+            </li>
+            <li>
+              <span class="text-xs text-slate-400 block">Acoperire completă</span>
+              Actualitate internă, decizii europene, economie, tehnologie, cultură și mediu.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main id="main-portal-view" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- Filter Status Banner -->
+    <div id="filter-banner" class="hidden mb-6 flex items-center justify-between bg-petrol-100 text-petrol-900 px-4 py-3 rounded-lg border border-petrol-700/20">
+      <p class="text-sm font-medium" id="filter-status-text"></p>
+      <button onclick="resetView()" class="text-xs font-bold uppercase tracking-wider text-terracotta-600 hover:underline">Resetează filtrul</button>
+    </div>
+
+    <!-- Top Editorial Grid: Featured Hero + Latest Timeline -->
+    <section id="hero-section" class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <!-- Featured Lead Story (8 cols) -->
+      <div id="featured-article-container" class="lg:col-span-8"></div>
+
+      <!-- Right Sidebar: Cronologic / Ultimele Știri (4 cols) -->
+      <aside class="lg:col-span-4 bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
+            <h2 class="font-serif font-bold text-xl text-petrol-900 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-terracotta-500"></span>
+              Fluxul Orei
+            </h2>
+            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Cronologic</span>
+          </div>
+          <div id="latest-timeline" class="divide-y divide-slate-100"></div>
+        </div>
+        <div class="mt-5 pt-4 border-t border-slate-100">
+          <button onclick="scrollToGrid()" class="w-full py-2.5 text-center text-xs font-bold uppercase tracking-wider text-petrol-900 bg-petrol-50 hover:bg-petrol-100 rounded-lg transition">
+            Vezi toate articolele zilei →
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Category News Grid -->
+    <section id="news-grid-section" class="mb-14">
+      <div class="flex items-center justify-between mb-6 border-b border-slate-200 pb-3">
+        <h2 id="grid-heading" class="font-serif font-bold text-2xl text-petrol-900">Toate Știrile</h2>
+        <span id="articles-count" class="text-xs font-medium text-slate-500"></span>
+      </div>
+      <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </section>
+
+    <!-- Video / Multimedia Feature Band -->
+    <section class="bg-petrol-900 text-white rounded-2xl p-6 sm:p-8 mb-14 shadow-lg">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-3">
+        <div>
+          <span class="text-amberpulse text-xs font-bold uppercase tracking-widest">Dosare &amp; Analize</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-1">LaOraFixă — Dosare Tematice</h2>
+        </div>
+        <p class="text-sm text-slate-300 max-w-md">Sinteze aprofundate despre marile proiecte de infrastructură, tranziția energetică și politicile europene.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article onclick="openVideoModal('Coridoarele feroviare europene și impactul asupra economiei românești')" class="group cursor-pointer bg-petrol-800/70 rounded-xl overflow-hidden border border-petrol-700/60 hover:border-amberpulse transition">
+          <div class="relative aspect-video overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80" alt="Infrastructură feroviară" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+              <span class="w-11 h-11 rounded-full bg-terracotta-500 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">▶</span>
+            </div>
+            <span class="absolute bottom-2 right-2 bg-black/75 text-white text-[11px] font-semibold px-2 py-0.5 rounded">Dosar Economie</span>
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amberpulse">Transport &amp; UE</span>
+            <h3 class="font-serif font-bold text-lg mt-1 group-hover:text-amberpulse transition">Coridoarele feroviare europene și modernizarea rutelor comerciale</h3>
+          </div>
+        </article>
+
+        <article onclick="openVideoModal('Cum se transformă rețelele energetice pentru stocarea energiei regenerabile')" class="group cursor-pointer bg-petrol-800/70 rounded-xl overflow-hidden border border-petrol-700/60 hover:border-amberpulse transition">
+          <div class="relative aspect-video overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Energie solară" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+              <span class="w-11 h-11 rounded-full bg-terracotta-500 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">▶</span>
+            </div>
+            <span class="absolute bottom-2 right-2 bg-black/75 text-white text-[11px] font-semibold px-2 py-0.5 rounded">Dosar Verde</span>
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amberpulse">Tranziție Verde</span>
+            <h3 class="font-serif font-bold text-lg mt-1 group-hover:text-amberpulse transition">Stocarea în baterii de mare capacitate și echilibrarea sistemului energetic</h3>
+          </div>
+        </article>
+
+        <article onclick="openVideoModal('Regulamentul European privind Inteligența Artificială și drepturile cetățenilor')" class="group cursor-pointer bg-petrol-800/70 rounded-xl overflow-hidden border border-petrol-700/60 hover:border-amberpulse transition">
+          <div class="relative aspect-video overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Tehnologie și AI" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+              <span class="w-11 h-11 rounded-full bg-terracotta-500 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">▶</span>
+            </div>
+            <span class="absolute bottom-2 right-2 bg-black/75 text-white text-[11px] font-semibold px-2 py-0.5 rounded">Dosar Tech</span>
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amberpulse">Digitalizare</span>
+            <h3 class="font-serif font-bold text-lg mt-1 group-hover:text-amberpulse transition">Transparența algoritmică și protecția datelor în spațiul european</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription Box -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-6">
+      <div class="max-w-xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Sinteza Zilei</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-petrol-900 mt-1">Primește cele mai importante 5 știri direct pe email</h2>
+        <p class="text-sm text-slate-600 mt-2">Fără spam și fără titluri senzaționaliste. O singură selecție clară a evenimentelor esențiale ale zilei.</p>
+      </div>
+      <form onsubmit="handleNewsletterSubmit(event)" class="w-full lg:w-auto flex flex-col sm:flex-row gap-3">
+        <input id="newsletter-email" type="email" required placeholder="adresa.ta@email.ro" class="px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-petrol-900 w-full sm:w-72" />
+        <button type="submit" class="bg-petrol-900 hover:bg-petrol-800 text-white font-semibold text-sm px-6 py-3 rounded-lg transition shrink-0">
+          Abonează-te gratuit
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Single Article Reader View (Hidden until an article is clicked) -->
+  <section id="article-reader-view" class="hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <button onclick="closeArticleReader()" class="inline-flex items-center gap-2 text-sm font-semibold text-petrol-900 hover:text-terracotta-600 mb-6 transition">
+      ← Înapoi la prima pagină LaOraFixă.ro
+    </button>
+    <article id="article-reader-content" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm"></article>
+    <div class="mt-10">
+      <h3 class="font-serif font-bold text-xl text-petrol-900 mb-4">Alte știri din aceeași categorie</h3>
+      <div id="related-articles" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Legal Pages Viewer (Hidden until a legal link is clicked) -->
+  <section id="legal-reader-view" class="hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <button onclick="closeLegalPage()" class="inline-flex items-center gap-2 text-sm font-semibold text-petrol-900 hover:text-terracotta-600 mb-6 transition">
+      ← Înapoi la știrile LaOraFixă.ro
+    </button>
+
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="bg-petrol-900 text-white px-6 py-5 border-b border-petrol-800">
+        <span class="text-xs font-bold uppercase tracking-wider text-amberpulse">Documentație Oficială &amp; Conformitate</span>
+        <h1 class="font-serif text-2xl sm:text-3xl font-bold mt-1">Informații Legale — LaOraFixă.ro</h1>
+      </div>
+
+      <!-- Legal Tabs -->
+      <div class="flex flex-wrap border-b border-slate-200 bg-slate-50 px-4 pt-3 gap-2">
+        <button id="tab-termeni" onclick="openLegalPage('termeni')" class="legal-tab px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 transition">Termeni și Condiții</button>
+        <button id="tab-gdpr" onclick="openLegalPage('gdpr')" class="legal-tab px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 transition">Politica de Confidențialitate (GDPR)</button>
+        <button id="tab-cookies" onclick="openLegalPage('cookies')" class="legal-tab px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 transition">Politica de Cookie-uri</button>
+        <button id="tab-editorial" onclick="openLegalPage('editorial')" class="legal-tab px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-lg border-b-2 transition">Politică Editorială &amp; AI</button>
+      </div>
+
+      <div id="legal-content-body" class="p-6 sm:p-10 text-slate-700 leading-relaxed space-y-5 text-sm sm:text-base"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-petrol-950 text-slate-300 mt-16 border-t border-petrol-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-petrol-800">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded bg-terracotta-500 flex items-center justify-center text-white font-bold">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2"></circle><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 7v5l3.5 2"></path></svg>
+            </div>
+            <span class="font-serif font-bold text-2xl text-white">LaOra<span class="text-terracotta-500">Fixă</span>.ro</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Portal independent de informare și sinteză jurnalistică. Monitorizăm și sintetizăm cele mai relevante evenimente din România și Uniunea Europeană la fiecare oră fixă, cu respectarea legislației privind drepturile de autor și transparența editorială.
+          </p>
+          <div class="mt-4 text-xs text-slate-400 bg-petrol-900/80 border border-petrol-800 rounded-lg p-3.5 max-w-md">
+            <p class="font-semibold text-slate-200 mb-1">Casetă Redacțională &amp; Operator:</p>
+            <p>Editor: <span class="text-slate-300">[Denumire Firmă SRL / PFA]</span> · CUI: <span class="text-slate-300">[ROXXXXXXXX]</span></p>
+            <p>Nr. Reg. Com.: <span class="text-slate-300">[J40/XXXX/2026]</span> · Sediu: <span class="text-slate-300">București, România</span></p>
+            <p>Contact redacție &amp; drept la replică: <a href="mailto:redactie@laorafixa.ro" class="text-amberpulse hover:underline">redactie@laorafixa.ro</a></p>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Secțiuni</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#" onclick="filterCategory('Actualitate', event)" class="hover:text-white transition">Actualitate</a></li>
+            <li><a href="#" onclick="filterCategory('Europa', event)" class="hover:text-white transition">Europa</a></li>
+            <li><a href="#" onclick="filterCategory('Economie', event)" class="hover:text-white transition">Economie</a></li>
+            <li><a href="#" onclick="filterCategory('Tech & Știință', event)" class="hover:text-white transition">Tech &amp; Știință</a></li>
+            <li><a href="#" onclick="filterCategory('Cultură', event)" class="hover:text-white transition">Cultură</a></li>
+            <li><a href="#" onclick="filterCategory('Verde', event)" class="hover:text-white transition">Verde</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Informații Legale</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><button onclick="openLegalPage('termeni')" class="hover:text-white transition text-left">Termeni și Condiții</button></li>
+            <li><button onclick="openLegalPage('gdpr')" class="hover:text-white transition text-left">Politica de Confidențialitate (GDPR)</button></li>
+            <li><button onclick="openLegalPage('cookies')" class="hover:text-white transition text-left">Politica de Cookie-uri</button></li>
+            <li><button onclick="openLegalPage('editorial')" class="hover:text-white transition text-left">Politică Editorială &amp; Transparență AI</button></li>
+            <li><a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">ANPC — Protecția Consumatorilor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <p>© 2026 LaOraFixă.ro. Toate drepturile rezervate.</p>
+        <p>Informațiile sunt sintetizate conform art. 9 lit. c) din Legea nr. 8/1996, cu menționarea sursei primare.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GDPR Cookie Consent Banner -->
+  <div id="cookie-banner" class="hidden fixed bottom-4 left-4 right-4 max-w-4xl mx-auto bg-petrol-950 text-white border border-petrol-700 rounded-xl p-5 shadow-2xl z-50">
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        <strong class="text-white block mb-1">Respectăm confidențialitatea datelor dumneavoastră (GDPR)</strong>
+        Folosim cookie-uri strict necesare pentru funcționarea portalului <strong>LaOraFixă.ro</strong> și, doar cu acordul dumneavoastră, cookie-uri de analiză a traficului. Puteți consulta detalii în <button onclick="openLegalPage('cookies')" class="text-amberpulse underline">Politica de Cookie-uri</button>.
+      </div>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <button onclick="acceptCookies('essential')" class="px-3.5 py-2 rounded-lg border border-petrol-700 text-xs font-semibold text-slate-200 hover:bg-petrol-800 transition">Doar esențiale</button>
+        <button onclick="acceptCookies('all')" class="px-4 py-2 rounded-lg bg-terracotta-500 hover:bg-terracotta-600 text-xs font-semibold text-white transition">Acceptă toate</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal for Video Preview / Notifications -->
+  <div id="app-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const categories = ['Toate', 'Actualitate', 'Europa', 'Economie', 'Tech & Știință', 'Cultură', 'Verde'];
+    let activeCategory = 'Toate';
+    let searchQuery = '';
+    let fontSizeScale = 1;
+
+    // Articole demonstrative (înlocuite automat când stiri.json este populat)
+    const articlesData = [
+      {
+        id: 101,
+        category: 'Economie',
+        title: 'Investițiile în infrastructura energetica și digitală accelerează ritmul de creștere economică în Europa Centrală',
+        summary: 'Proiectele cofinanțate prin fondurile europene de coeziune și mecanismele de redresare susțin modernizarea rețelelor de transport și a capacităților industriale din regiune.',
+        author: 'Redacția LaOraFixă',
+        time: 'Astăzi, 12:00',
+        readTime: '3 min',
+        featured: true,
+        breaking: true,
+        image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80',
+        imageCredit: 'Foto: Maxim Hopman / Unsplash',
+        content: [
+          'Economiile din Europa Centrală și de Est înregistrează o consolidare a investițiilor publice în proiecte strategice de infrastructură, energie regenerabilă și digitalizare administrativă, conform analizelor economice publicate la nivel european.',
+          'Specialiștii subliniază că absorbția eficientă a fondurilor europene reprezintă principalul motor de stabilitate macroeconomică, compensând temperarea cererii externe de pe piețele occidentale.',
+          'În România, sectoarele construcțiilor inginerești și serviciilor tehnologice continuă să atragă capital semnificativ, potrivit datelor agregate din rapoartele economice oficiale.'
+        ]
+      },
+      {
+        id: 102,
+        category: 'Europa',
+        title: 'Comisia Europeană pregătește un nou cadru pentru interconectarea rețelelor de transport și energie',
+        summary: 'Planul vizează reducerea blocajelor transfrontaliere și creșterea rezilienței energetice pentru statele membre din sud-estul continentului.',
+        author: 'Redacția LaOraFixă',
+        time: 'Astăzi, 11:00',
+        readTime: '3 min',
+        featured: false,
+        breaking: false,
+        image: 'https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=900&q=80',
+        imageCredit: 'Foto: Guillaume Périgois / Unsplash',
+        content: [
+          'Oficialii europeni analizează extinderea coridoarelor prioritare de transport și energie pentru a asigura o integrare mai rapidă între piețele din Europa Centrală și cele din regiunea Mării Negre.',
+          'Noile propuneri pun accent pe simplificarea procedurilor de autorizare pentru proiectele de interes comun și pe finanțarea capacităților de interconectare electrică.',
+          'Documentul urmează să fie dezbătut în cadrul Consiliului Uniunii Europene în perioada următoare, informează sursele instituționale europene.'
+        ]
+      },
+      {
+        id: 103,
+        category: 'Tech & Știință',
+        title: 'Instituțiile publice adoptă soluții de automatizare și inteligență artificială pentru reducerea birocrației',
+        summary: 'Sistemele de procesare automată a documentelor și asistenții digitali scurtează timpii de răspuns pentru cetățeni și mediul de afaceri.',
+        author: 'Redacția LaOraFixă',
+        time: 'Astăzi, 10:00',
+        readTime: '4 min',
+        featured: false,
+        breaking: false,
+        image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80',
+        imageCredit: 'Foto: Alexandre Debiève / Unsplash',
+        content: [
+          'Digitalizarea serviciilor publice intră într-o nouă etapă prin integrarea instrumentelor de analiză automată a datelor și a fluxurilor electronice de avizare.',
+          'Conform standardelor europene privind guvernanța datelor, sistemele implementate sunt concepute să funcționeze sub supraveghere umană strictă și cu respectarea normelor de securitate cibernetică.',
+          'Expertiza tehnică arată că automatizarea sarcinilor repetitive permite personalului administrativ să se concentreze pe activități de analiză și decizie.'
+        ]
+      },
+      {
+        id: 104,
+        category: 'Verde',
+        title: 'Capacitățile de producție din surse solare și eoliene ating un nou prag record în sistemul energetic național',
+        summary: 'Condițiile meteorologice favorabile și punerea în funcțiune a noilor parcuri fotovoltaice contribuie la scăderea prețurilor pe piața spot.',
+        author: 'Redacția LaOraFixă',
+        time: 'Astăzi, 09:00',
+        readTime: '3 min',
+        featured: false,
+        breaking: false,
+        image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80',
+        imageCredit: 'Foto: Appolinary Kalashnikova / Unsplash',
+        content: [
+          'Producția de energie electrică din surse regenerabile a acoperit peste jumătate din consumul instantaneu la nivel național în intervalele de vârf solar.',
+          'Operatorii din sectorul energetic subliniază importanța investițiilor paralele în capacități de stocare în baterii pentru a menține echilibrul rețelei în orele de seară.',
+          'Tendința confirmă ritmul accelerat al proiectelor finanțate prin Fondul pentru Modernizare, potrivit datelor din sectorul energetic.'
+        ]
+      },
+      {
+        id: 105,
+        category: 'Actualitate',
+        title: 'Programele de modernizare a infrastructurii spitalicești intră în etapa de implementare în mai multe județe',
+        summary: 'Investițiile vizează dotarea unităților medicale cu echipamente de diagnostic de ultimă generație și eficientizarea energetică a clădirilor.',
+        author: 'Redacția LaOraFixă',
+        time: 'Astăzi, 08:00',
+        readTime: '3 min',
+        featured: false,
+        breaking: false,
+        image: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80',
+        imageCredit: 'Foto: Roman Kraft / Unsplash',
+        content: [
+          'Autoritățile locale și unitățile sanitare au demarat procedurile de achiziție și execuție pentru proiectele de modernizare a secțiilor de diagnostic și tratament.',
+          'Obiectivul principal al acestor investiții este creșterea calității actului medical și reducerea timpilor de așteptare pentru pacienți în ambulatorii.',
+          'Monitorizarea stadiului lucrărilor se realizează lunar prin platformele publice de raportare a investițiilor.'
+        ]
+      }
+    ];
+
+    // Documentația legală completă
+    const legalDocuments = {
+      termeni: `
+        <h2 class="font-serif text-2xl font-bold text-petrol-900">1. Termeni și Condiții de Utilizare — LaOraFixă.ro</h2>
+        <p>Prezentul document stabilește condițiile generale de accesare și utilizare a portalului de informare <strong>LaOraFixă.ro</strong>. Accesarea și navigarea pe acest site implică acceptarea necondiționată a acestor termeni.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">2. Natura informațiilor și Drepturile de Autor (Legea nr. 8/1996)</h3>
+        <p><strong>LaOraFixă.ro</strong> este un portal de sinteză jurnalistică care monitorizează fluxurile publice de știri din România și Uniunea Europeană. În conformitate cu <strong>art. 9 lit. c) din Legea nr. 8/1996 privind dreptul de autor și drepturile conexe</strong>, știrile și informațiile de presă simple (faptele brute și datele obiective) nu fac obiectul protecției dreptului de autor.</p>
+        <p>Fiecare articol publicat pe <strong>LaOraFixă.ro</strong> reprezintă o redactare originală, reformulată integral într-un stil jurnalistic propriu, cu menționarea explicită a sursei primare a informației. Copierea integrală a articolelor redactate de LaOraFixă.ro fără citarea sursei printr-un link activ este interzisă.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">3. Drepturile asupra materialelor vizuale</h3>
+        <p>Fotografiile utilizate pentru ilustrarea articolelor provin din baze de date cu licență comercială gratuită (Pexels, Unsplash) sau din arhiva proprie, cu afișarea creditului fotografului sub fiecare imagine.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">4. Limitarea răspunderii</h3>
+        <p>Redacția depune toate eforturile pentru acuratețea informațiilor publicate la fiecare oră fixă. Totuși, nu ne asumăm răspunderea pentru eventualele erori din sursele primare citate. Pentru sesizări sau solicitări de rectificare, ne puteți contacta la <a href="mailto:redactie@laorafixa.ro" class="text-terracotta-600 underline">redactie@laorafixa.ro</a>.</p>
+      `,
+      gdpr: `
+        <h2 class="font-serif text-2xl font-bold text-petrol-900">Politica de Confidențialitate și Protecția Datelor (GDPR)</h2>
+        <p><strong>LaOraFixă.ro</strong> respectă prevederile <strong>Regulamentului (UE) 2016/679 (GDPR)</strong> privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">1. Ce date colectăm și în ce scop</h3>
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>Abonarea la Newsletter:</strong> Colectăm exclusiv adresa dumneavoastră de email, în baza consimțământului explicit (art. 6 alin. 1 lit. a GDPR), pentru a vă trimite sinteza zilnică a știrilor. Vă puteți dezabona oricând printr-un singur clic.</li>
+          <li><strong>Date tehnice de navigare:</strong> Serverul de găzduire poate înregistra temporar adresa IP anonimizată, tipul browserului și ora accesării, strict în scopul asigurării securității cibernetice și prevenirea atacurilor informatice (interes legitim, art. 6 alin. 1 lit. f GDPR).</li>
+        </ul>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">2. Drepturile dumneavoastră</h3>
+        <p>Aveți dreptul de acces la date, dreptul la rectificare, dreptul la ștergere („dreptul de a fi uitat”), dreptul la restricționarea prelucrării și dreptul de a depune o plângere la <strong>Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)</strong> — <a href="https://www.dataprotection.ro/" target="_blank" rel="noopener noreferrer" class="text-terracotta-600 underline">www.dataprotection.ro</a>.</p>
+        <p>Pentru exercitarea oricărui drept GDPR, scrieți-ne la: <a href="mailto:redactie@laorafixa.ro" class="text-terracotta-600 underline">redactie@laorafixa.ro</a>.</p>
+      `,
+      cookies: `
+        <h2 class="font-serif text-2xl font-bold text-petrol-900">Politica de Utilizare a Modulelor Cookie</h2>
+        <p>Portalul <strong>LaOraFixă.ro</strong> utilizează module cookie și tehnologii similare (LocalStorage) pentru a oferi o experiență rapidă și sigură de lectură.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">1. Categorii de cookie-uri utilizate</h3>
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li><strong>Cookie-uri strict necesare:</strong> Rețin preferința dumneavoastră privind consimțământul GDPR și setările de afișare (ex. dimensiunea fontului la citire). Nu necesită acord prealabil.</li>
+          <li><strong>Cookie-uri de analiză (opționale):</strong> Ne ajută să înțelegem care sunt cele mai citite categorii de știri, în mod agregat și anonimizat. Sunt activate doar dacă apăsați „Acceptă toate”.</li>
+        </ul>
+        <div class="pt-3">
+          <button onclick="resetCookieConsent()" class="bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition">Resetează preferințele cookie</button>
+        </div>
+      `,
+      editorial: `
+        <h2 class="font-serif text-2xl font-bold text-petrol-900">Politică Editorială &amp; Transparență privind Inteligența Artificială</h2>
+        <p>În acord cu principiile <strong>Regulamentului European privind Inteligența Artificială (EU AI Act)</strong> și cu standardele deontologice ale jurnalismului modern, <strong>LaOraFixă.ro</strong> informează cititorii în mod transparent asupra modului în care sunt realizate materialele publicate.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">1. Fluxul de agregare și sinteză orară</h3>
+        <p>La fiecare oră fixă, sistemul nostru editorial monitorizează fluxurile publice RSS ale principalelor agenții de presă și instituții media din România. Subiectele de interes public sunt sintetizate și reformulate cu ajutorul instrumentelor de inteligență artificială, urmărind eliminarea senzaționalismului (clickbait) și prezentarea clară a faptelor.</p>
+        <h3 class="font-serif text-lg font-bold text-petrol-900 pt-2">2. Supraveghere umană și dreptul la replică</h3>
+        <p>Întregul proces editorial se desfășoară sub supravegherea și responsabilitatea editorului <strong>LaOraFixă.ro</strong>. Cititorii, instituțiile sau persoanele vizate de o știre pot solicita oricând clarificări, rectificări sau publicarea unui drept la replică la adresa <a href="mailto:redactie@laorafixa.ro" class="text-terracotta-600 underline">redactie@laorafixa.ro</a>.</p>
+      `
+    };
+
+    // Inițializare la încărcarea paginii
+    document.addEventListener('DOMContentLoaded', () => {
+      updateDateDisplay();
+      renderCategories();
+      renderAll();
+      loadDynamicNews();
+      checkCookieBanner();
+      setInterval(loadDynamicNews, 300000); // Verifică la fiecare 5 minute
+    });
+
+    function updateDateDisplay() {
+      const now = new Date();
+      const options = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+      const formatted = now.toLocaleDateString('ro-RO', options);
+      document.getElementById('current-date').textContent = formatted.charAt(0).toUpperCase() + formatted.slice(1);
+    }
+
+    async function loadDynamicNews() {
+      const indicator = document.getElementById('sync-indicator');
+      const statusText = document.getElementById('sync-status-text');
+      try {
+        const response = await fetch('stiri.json?t=' + Date.now());
+        if (response.ok) {
+          const liveArticles = await response.json();
+          if (Array.isArray(liveArticles) && liveArticles.length > 0) {
+            articlesData.splice(0, articlesData.length, ...liveArticles);
+            renderAll();
+            const ora = new Date().toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' });
+            if (indicator) indicator.className = 'w-2 h-2 rounded-full bg-emerald-400';
+            if (statusText) statusText.textContent = `Actualizat (${ora})`;
+            return;
+          }
+        }
+        throw new Error('stiri.json gol sau indisponibil');
+      } catch (err) {
+        if (indicator) indicator.className = 'w-2 h-2 rounded-full bg-amberpulse';
+        if (statusText) statusText.textContent = 'Ediție Demo Locală';
+      }
+    }
+
+    async function manualRefreshNews() {
+      const icon = document.getElementById('refresh-icon');
+      if (icon) icon.classList.add('animate-spin');
+      await loadDynamicNews();
+      setTimeout(() => { if (icon) icon.classList.remove('animate-spin'); }, 600);
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('category-tabs');
+      container.innerHTML = categories.map(cat => {
+        const isActive = cat === activeCategory;
+        return `<button onclick="filterCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition ${
+          isActive
+            ? 'bg-terracotta-500 text-white shadow-sm'
+            : 'text-slate-300 hover:text-white hover:bg-petrol-800'
+        }">${cat}</button>`;
+      }).join('');
+    }
+
+    function getFilteredArticles() {
+      return articlesData.filter(art => {
+        const matchCat = activeCategory === 'Toate' || art.category === activeCategory;
+        const q = searchQuery.trim().toLowerCase();
+        const matchSearch = !q ||
+          art.title.toLowerCase().includes(q) ||
+          art.summary.toLowerCase().includes(q) ||
+          art.category.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+    }
+
+    function renderAll() {
+      const filtered = getFilteredArticles();
+      updateBreakingTicker();
+      renderFeatured(filtered);
+      renderTimeline();
+      renderGrid(filtered);
+      updateFilterBanner(filtered.length);
+    }
+
+    function updateBreakingTicker() {
+      const breakingArt = articlesData.find(a => a.breaking) || articlesData[0];
+      const btn = document.getElementById('breaking-ticker-btn');
+      if (breakingArt && btn) {
+        btn.textContent = `${breakingArt.title} (${breakingArt.time})`;
+        btn.dataset.id = breakingArt.id;
+      }
+    }
+
+    function openBreakingArticle() {
+      const id = Number(document.getElementById('breaking-ticker-btn').dataset.id);
+      if (id) openArticle(id);
+    }
+
+    function renderFeatured(filtered) {
+      const container = document.getElementById('featured-article-container');
+      const heroSection = document.getElementById('hero-section');
+
+      if (filtered.length === 0) {
+        heroSection.classList.add('hidden');
+        return;
+      }
+      heroSection.classList.remove('hidden');
+
+      const lead = filtered.find(a => a.featured) || filtered[0];
+      container.innerHTML = `
+        <article onclick="openArticle(${lead.id})" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition h-full flex flex-col">
+          <div class="relative aspect-[16/9] overflow-hidden bg-slate-100">
+            <img src="${lead.image}" alt="${lead.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="bg-petrol-900 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-md shadow">${lead.category}</span>
+              ${lead.breaking ? '<span class="bg-terracotta-500 text-white text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md shadow">Subiectul Orei</span>' : ''}
+            </div>
+          </div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
+                <span class="font-semibold text-petrol-900">${lead.author}</span>
+                <span>•</span>
+                <span>${lead.time}</span>
+                <span>•</span>
+                <span>Lectură: ${lead.readTime}</span>
+              </div>
+              <h1 class="font-serif font-bold text-2xl sm:text-3xl lg:text-4xl text-petrol-900 leading-tight group-hover:text-terracotta-600 transition">
+                ${lead.title}
+              </h1>
+              <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed line-clamp-3">
+                ${lead.summary}
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600 group-hover:translate-x-1 transition inline-block">Citește articolul complet →</span>
+              <span class="text-[11px] text-slate-400">${lead.imageCredit || ''}</span>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('latest-timeline');
+      const recent = articlesData.slice(0, 5);
+      container.innerHTML = recent.map(art => `
+        <article onclick="openArticle(${art.id})" class="py-3.5 first:pt-0 last:pb-0 cursor-pointer group">
+          <div class="flex items-center gap-2 text-[11px] text-slate-400 mb-1">
+            <span class="font-bold text-terracotta-600">${art.time}</span>
+            <span>•</span>
+            <span class="uppercase tracking-wider font-semibold text-petrol-800">${art.category}</span>
+          </div>
+          <h3 class="font-serif font-semibold text-base text-slate-900 group-hover:text-terracotta-600 transition leading-snug line-clamp-2">
+            ${art.title}
+          </h3>
+        </article>
+      `).join('');
+    }
+
+    function renderGrid(filtered) {
+      const grid = document.getElementById('articles-grid');
+      const heading = document.getElementById('grid-heading');
+      const count = document.getElementById('articles-count');
+
+      heading.textContent = activeCategory === 'Toate' ? 'Toate Știrile' : `Secțiunea: ${activeCategory}`;
+      count.textContent = `${filtered.length} ${filtered.length === 1 ? 'articol' : 'articole'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-xl border border-slate-200 p-10 text-center">
+            <p class="font-serif text-xl text-petrol-900 font-bold">Nu am găsit știri pentru criteriile selectate.</p>
+            <p class="text-sm text-slate-500 mt-1">Încearcă alt cuvânt cheie sau revino la toate categoriile.</p>
+            <button onclick="resetView()" class="mt-4 bg-petrol-900 text-white text-xs font-semibold px-4 py-2 rounded-lg">Afișează toate știrile</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(art => `
+        <article onclick="openArticle(${art.id})" class="group cursor-pointer bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+          <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+            <img src="${art.image}" alt="${art.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-petrol-900/90 text-white text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+              ${art.category}
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>${art.time}</span>
+                <span>•</span>
+                <span>${art.readTime}</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-petrol-900 leading-snug group-hover:text-terracotta-600 transition line-clamp-3">
+                ${art.title}
+              </h3>
+              <p class="text-slate-600 text-sm mt-2.5 line-clamp-2 leading-relaxed">
+                ${art.summary}
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+              <span>${art.author}</span>
+              <span class="font-semibold text-petrol-900 group-hover:text-terracotta-600">Citește →</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openArticle(id) {
+      const art = articlesData.find(a => a.id === id);
+      if (!art) return;
+
+      document.getElementById('main-portal-view').classList.add('hidden');
+      document.getElementById('legal-reader-view').classList.add('hidden');
+      const readerView = document.getElementById('article-reader-view');
+      readerView.classList.remove('hidden');
+
+      const readerContent = document.getElementById('article-reader-content');
+      readerContent.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <span class="bg-petrol-900 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded">${art.category}</span>
+          <div class="flex items-center gap-2">
+            <button onclick="changeFontSize(-0.1)" class="px-2.5 py-1 text-xs font-bold border border-slate-300 rounded hover:bg-slate-100" title="Micșorează textul">A-</button>
+            <button onclick="changeFontSize(0.1)" class="px-2.5 py-1 text-xs font-bold border border-slate-300 rounded hover:bg-slate-100" title="Mărește textul">A+</button>
+            <button onclick="copyArticleLink()" class="px-3 py-1 text-xs font-semibold bg-petrol-50 text-petrol-900 rounded hover:bg-petrol-100">Copiază link</button>
+          </div>
+        </div>
+        <h1 class="font-serif font-bold text-3xl sm:text-4xl text-petrol-900 leading-tight mb-4">${art.title}</h1>
+        <p class="text-lg text-slate-600 font-medium leading-relaxed mb-6 border-l-4 border-terracotta-500 pl-4">${art.summary}</p>
+        <div class="flex items-center gap-3 text-xs text-slate-500 pb-6 mb-6 border-b border-slate-200">
+          <span class="font-bold text-petrol-900">${art.author}</span>
+          <span>•</span>
+          <span>Publicat: ${art.time}</span>
+          <span>•</span>
+          <span>Timp de citire: ${art.readTime}</span>
+        </div>
+        <figure class="mb-8">
+          <img src="${art.image}" alt="${art.title}" class="w-full rounded-xl max-h-[460px] object-cover">
+          ${art.imageCredit ? `<figcaption class="text-xs text-slate-400 mt-2 text-right">${art.imageCredit}</figcaption>` : ''}
+        </figure>
+        <div id="article-body-paragraphs" class="space-y-5 text-slate-800 leading-relaxed" style="font-size: ${fontSizeScale}rem">
+          ${art.content.map(p => `<p>${p}</p>`).join('')}
+        </div>
+      `;
+
+      // Articole similare
+      const related = articlesData.filter(a => a.id !== art.id && a.category === art.category).slice(0, 2);
+      const fallbackRelated = related.length ? related : articlesData.filter(a => a.id !== art.id).slice(0, 2);
+      document.getElementById('related-articles').innerHTML = fallbackRelated.map(r => `
+        <article onclick="openArticle(${r.id})" class="cursor-pointer bg-white p-4 rounded-xl border border-slate-200 hover:border-petrol-700 transition">
+          <span class="text-[11px] font-bold uppercase text-terracotta-600">${r.category}</span>
+          <h4 class="font-serif font-bold text-lg text-petrol-900 mt-1 hover:text-terracotta-600 transition">${r.title}</h4>
+          <span class="text-xs text-slate-400 mt-2 block">${r.time}</span>
+        </article>
+      `).join('');
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeArticleReader() {
+      document.getElementById('article-reader-view').classList.add('hidden');
+      document.getElementById('main-portal-view').classList.remove('hidden');
+    }
+
+    function changeFontSize(delta) {
+      fontSizeScale = Math.min(1.35, Math.max(0.85, +(fontSizeScale + delta).toFixed(2)));
+      const body = document.getElementById('article-body-paragraphs');
+      if (body) body.style.fontSize = `${fontSizeScale}rem`;
+    }
+
+    function copyArticleLink() {
+      navigator.clipboard.writeText(window.location.href);
+      showModal('<h3 class="font-serif font-bold text-xl text-petrol-900">Link copiat</h3><p class="text-sm text-slate-600 mt-2">Adresa articolului a fost copiată în clipboard.</p>');
+    }
+
+    function filterCategory(cat, event) {
+      if (event) event.preventDefault();
+      activeCategory = cat;
+      closeArticleReader();
+      closeLegalPage();
+      renderCategories();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      closeArticleReader();
+      closeLegalPage();
+      renderAll();
+    }
+
+    function updateFilterBanner(count) {
+      const banner = document.getElementById('filter-banner');
+      const text = document.getElementById('filter-status-text');
+      if (activeCategory !== 'Toate' || searchQuery.trim() !== '') {
+        banner.classList.remove('hidden');
+        text.textContent = `Afișezi ${count} rezultate pentru categoria „${activeCategory}”${searchQuery ? ` și căutarea „${searchQuery}”` : ''}.`;
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function resetView(event) {
+      if (event) event.preventDefault();
+      activeCategory = 'Toate';
+      searchQuery = '';
+      const searchInput = document.getElementById('search-input');
+      if (searchInput) searchInput.value = '';
+      closeArticleReader();
+      closeLegalPage();
+      renderCategories();
+      renderAll();
+    }
+
+    function scrollToGrid() {
+      document.getElementById('news-grid-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function toggleLiveDrawer() {
+      document.getElementById('live-drawer').classList.toggle('hidden');
+    }
+
+    function toggleMobileSearch() {
+      document.getElementById('mobile-search-bar').classList.toggle('hidden');
+    }
+
+    function openLegalPage(tabKey) {
+      document.getElementById('main-portal-view').classList.add('hidden');
+      document.getElementById('article-reader-view').classList.add('hidden');
+      const legalView = document.getElementById('legal-reader-view');
+      legalView.classList.remove('hidden');
+
+      document.querySelectorAll('.legal-tab').forEach(btn => {
+        btn.classList.remove('bg-white', 'text-petrol-900', 'border-terracotta-500');
+        btn.classList.add('text-slate-500', 'border-transparent');
+      });
+      const activeBtn = document.getElementById(`tab-${tabKey}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-white', 'text-petrol-900', 'border-terracotta-500');
+        activeBtn.classList.remove('text-slate-500', 'border-transparent');
+      }
+
+      document.getElementById('legal-content-body').innerHTML = legalDocuments[tabKey] || legalDocuments.termeni;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeLegalPage() {
+      document.getElementById('legal-reader-view').classList.add('hidden');
+      document.getElementById('main-portal-view').classList.remove('hidden');
+    }
+
+    function checkCookieBanner() {
+      if (!localStorage.getItem('laorafixa_cookie_consent')) {
+        document.getElementById('cookie-banner').classList.remove('hidden');
+      }
+    }
+
+    function acceptCookies(level) {
+      localStorage.setItem('laorafixa_cookie_consent', level);
+      document.getElementById('cookie-banner').classList.add('hidden');
+    }
+
+    function resetCookieConsent() {
+      localStorage.removeItem('laorafixa_cookie_consent');
+      document.getElementById('cookie-banner').classList.remove('hidden');
+    }
+
+    function openNewsletterModal() {
+      showModal(`
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Briefing LaOraFixă.ro</span>
+        <h3 class="font-serif font-bold text-2xl text-petrol-900 mt-1">Primește sinteza zilei pe email</h3>
+        <p class="text-sm text-slate-600 mt-2 mb-4">Cele mai importante 5 știri verificate ale zilei, livrate într-un singur mesaj clar.</p>
+        <form onsubmit="handleNewsletterSubmit(event)" class="space-y-3">
+          <input type="email" required placeholder="adresa.ta@email.ro" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm">
+          <button type="submit" class="w-full bg-petrol-900 text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-petrol-800">Confirmă abonarea</button>
+        </form>
+      `);
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      showModal(`
+        <div class="text-center py-4">
+          <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-3 text-xl font-bold">✓</div>
+          <h3 class="font-serif font-bold text-xl text-petrol-900">Abonare confirmată</h3>
+          <p class="text-sm text-slate-600 mt-2">Mulțumim! Vei primi sinteza editorială <strong>LaOraFixă.ro</strong> conform preferințelor tale.</p>
+        </div>
+      `);
+    }
+
+    function openVideoModal(title) {
+      showModal(`
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Dosar Tematic LaOraFixă.ro</span>
+        <h3 class="font-serif font-bold text-xl text-petrol-900 mt-1 mb-3">${title}</h3>
+        <div class="aspect-video bg-petrol-950 rounded-xl flex flex-col items-center justify-center text-white p-6 text-center">
+          <span class="text-3xl mb-2">▶</span>
+          <p class="text-sm text-slate-300">Materialul video / analiza completă este pregătită pentru redare în ediția curentă.</p>
+        </div>
+      `);
+    }
+
+    function showModal(html) {
+      document.getElementById('modal-body').innerHTML = html;
+      document.getElementById('app-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('app-modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>

@@ -1,5 +1,98 @@
 [
   {
+    "id": 1796976127238,
+    "category": "Actualitate",
+    "title": "Universitatea Craiova se apropiă de calificare directă în Conference League",
+    "summary": "Universitatea Craiova a înfrânt Kairat Almaty cu scorul 3-0 în runda a 5-a din Conference League, ocupând locul al 8-lea în grupa extinsă și având 33.6% de şanse de a se califica direct în optimile de finală.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 10:02",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1611287158961-84f21a9a9fb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8NHx8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk2OTc0OTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: little plant / Unsplash",
+    "content": [
+      "În o victorie importantă joi seară, Universitatea Craiova a înfrânt Kairat Almaty cu scorul 3-0 în runda a 5-a din Conference League, marcând presiunea de la 'primăvara europeană' pentru clubul român. Golurile au fost marcate de către Stevanovic (min. 12), Mora (min. 78) și Baiaram (min. 6). Acest rezultat îl plasează Universitatea Craiova pe locul al 8-lea în grupa extinsă, în poziția finală care permite calificarea directă în optimile de finală, cu 33.6% de şanse, conform datelor furnizate de Football Meets Data.",
+      "Pentru a-și asigura calificarea directă, Universitatea Craiova trebuie să păstreze poziția în ultima runda, în fața celor de la FC Copenhaga, într-un joc care va avea loc joi, 17 decembrie, de la ora 22:00, pe Stadionul Ion Oblemenco. Un rezultat favorabil ar putea fi determinant, deoarece, în cazul unei victorii cu același scor cu cel al victoriei Brann cu Genk, Universitatea Craiova ar fi sigură de prezența în optimi. Cu toate acestea, o performanță nefavorabilă ar putea împinge clubul din Bănie în afara top 8, chiar și în cazul unei victorii.",
+      "Potrivit datelor publicate de G4Media, Universitatea Craiova are posibilitatea de a beneficia de un premiu semnificativ mai mare de 800.000 de euro dacă va reuși să-și păstreze poziția în ultima rundă și să-și asigure calificarea directă, comparativ cu 200.000 de euro pentru calificarea în faza play-off-ului."
+    ]
+  },
+  {
+    "id": 1796976112813,
+    "category": "Actualitate",
+    "title": "Anchetă de urgență la urma descoperirii vulnerabilităților la sistemele de imigrare din șase țări",
+    "summary": "Guvernul britanic a deschis o anchetă de urgență după ce cercetătorul Eaton Zveare a publicat imagini cenzurate ale documentelor personale ale oamenilor de stat, inclusiv pașapoartelor și cererilor de viză.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 10:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1581553673739-c4906b5d0de8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8YW5jaGV0JUM0JTgzJTIwZGUlMjB1cmdlbiVDOCU5QiVDNCU4MyUyQyUyMHBhJUM4JTk5YXBvYXJ0ZSUyQyUyMHZ1bG5lcmFiaWxpdCVDNCU4MyVDOCU5QmklMkMlMjBzaXN0ZW0lMjBkZSUyMGltaWdyYXJlfHJvfDB8MHx8fDE3OTY5NzYxMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Kit (formerly ConvertKit) / Unsplash",
+    "content": [
+      "Guvernul britanic a deschis o anchetă de urgență în urma descoperirii vulnerabilităților la sistemele de imigrare din șase țări, a înscris cercetătorul Eaton Zveare. Într-un post pe blog, acesta a anunțat că a reușit să intre în bazele de date ale Nigeria, Etiopia, Ghana, Zambia, Fiji și Sri Lanka, accesând 830.000 de pașapoarte internaționale și peste 400.000 de cereri de viză, inclusiv documentele unor personalități de stat, precum președintelui francez Emmanuel Macron, fundatorul Microsoft, Bill Gates, directorul OpenAI, Sam Altman, actriței Angelina Jolie, prințului Harry și soției sale, Meghan Markle, precum și documentele unor membri ai familiilor regale scandinave și consilierului britanic pentru securitate națională, Jonathan Powell.",
+      "Eaton Zveare a subliniat că a ajuns la aceste documente prin sistemul nigerian de imigrare, unde a accesat 830.000 de pașapoarte internaționale și peste 400.000 de cereri de viză. Acesta a explicat că a semnalat încă de anul trecut vulnerabilitățile sistemului nigerian autorităților americane, care au alertat apoi autoritățile din Nigeria. Deși platformele celor șase state au fost create de dezvoltatori diferiți, toate prezentau vulnerabilități foarte similare, a afirmat Zveare. „Acestea sunt tehnici verificate și dovedite, cunoscute deja de zeci de ani. Este cu adevărat surprinzător să vezi defecte atât de comune într-o infrastructură atât de importantă”, a spus el, adăugând că toate problemele au fost remediate înainte ca descoperirile sale să fie publicate.",
+      "Cercetătorul a postat pe blog imagini ale pașapoartelor, cu datele sensibile acoperite, înainte de o prezentare la conferința de securitate Black Hat Europe, de la Londra. BBC nu a putut verifica în mod independent autenticitatea imaginilor, însă revista Wired a relatat că OpenAI a confirmat că Sam Altman a fost afectat și și-a schimbat deja pașaportul. Deși platformele celor șase state au fost create de dezvoltatori diferiți, toate prezentau vulnerabilități foarte similare, a afirmat Zveare.",
+      "Potrivit datelor publicate de HotNews, Eaton Zveare susține că aceste descoperiri ar putea avea implicații semnificative asupra securității naționale și a siguranței personale a oamenilor de stat. Acesta a subliniat importanța de a aborda cu serios aceste vulnerabilități, deoarece pot fi exploatați de oameni cu intenții malevoase. "
+    ]
+  },
+  {
+    "id": 1796976093999,
+    "category": "Actualitate",
+    "title": "Riscurile ascunse: cum se evaluează prezența aterosclerozei, a cancerului pulmonar și a infarcțiunilor inimice",
+    "summary": "În timp ce simptomele pot fi absente, riscurile pentru sănătate pot fi semnificative. Evaluarea prevențivă prin imagistică avansată poate ajuta la identificarea problemelor în stadii inițiale.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 10:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1616012480717-fd9867059ca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8aW1hZ2luZyUyMGF2YW5zYXQlQzQlODMlMkMlMjBpbmZhcmMlQzglOUJpdW5pJTIwaW5pbWljZSUyQyUyMGNhbmNlciUyMHB1bG1vbmFyfHJvfDB8MHx8fDE3OTY5NzYwOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Umanoide / Unsplash",
+    "content": [
+      "Într-un context în care simptomele pot fi absente, riscurile pentru sănătate pot fi semnificative. De exemplu, ateroscleroza, hipertensiunea arterială, colesterolul crescut, antecedentele familiale și fumatul pot ridica întrebări atât despre sănătatea arterelor inimii, cât și despre circulația cerebrală. În cazul persoanelor cu un istoric îndelungat de fumat, discuția despre prevenție se extinde și asupra depistării precoce a cancerului pulmonar. Dr. Ofelia Niță, medic primar Radiologie și Imagistică Medicală MONZA ARES, subliniază că factorii de risc tradiționali sunt insuficienți pentru a prezice riscul evenimentelor cardiovasculare viitoare. Aplicarea unei evaluări mai personalizate este esențială.",
+      "Imagistica avansată aduce astăzi un răspuns mai precis la această nevoie. La Centrul de Imagistică Avansată AI MONZA ARES, tehnologia CT cu achiziție rapidă și flexibilitatea protocoalelor permit evaluarea arterelor coronare și a circulației cervico-cerebrale în cadrul aceleiași sesiuni, atunci când există indicație pentru ambele investigații. O nouă direcție avută în vedere este integrarea screeningului pulmonar prin CT low-dose, pentru pacienții care îndeplinesc criteriile medicale necesare. Acesta permite identificarea modificărilor în stadii inițiale, oferind informații preciză pentru decizii terapeutice.",
+      "Ateroscleroza nu este o boală limitată la arterele inimii. Același proces poate afecta și arterele carotide și vertebrale, vase care asigură alimentarea cu sânge a mușchilor inimii. Boala se dezvoltă treptat în pereții arterelor, unde acumularea de lipide și procesele inflamatorii favorizează formarea plăcilor de aterom. Acestea pot crește fără să îngusteze semnificativ interiorul vasului, astfel încât sângele să continue să circule fără ca pacientul să resimtă durere. Riscul depinde însă și de structura acestor plăci, nu doar de gradul de îngustare a arterei. O placă vulnerabilă se poate rupe, favorizând formarea unui cheag de sânge care poate întrerupe brusc alimentarea cu sânge a unei părți din mușchiul inimii. Așa se explică de ce un infarct miocardic poate apărea chiar și la persoane care nu au avut anterior simptome sugestive.",
+      "Stenozele pot fi lent progresive, iar manifestările clinice pot apărea târziu, însă complicațiile pot fi extrem de semnificative și agresive. Angio-CT-ul coronarian permite medicului să privească întregul sistem de artere care alimentează inima cu sânge, oferind informații atât despre eventualele îngustări ale vaselor, cât și despre localizarea, extinderea și structura plăcilor de aterom. Identificarea acestor modificări într-un stadiu precoacă poate orienta deciziile terapeutice, de la inițierea sau ajustarea tratamentului pentru reducerea colesterolului până la recomandări individualizate privind stilul de viață. Informează HotNews."
+    ]
+  },
+  {
+    "id": 1796976072404,
+    "category": "Actualitate",
+    "title": "Zuckerberg și Chan se pregătesc pentru al patrulea copil",
+    "summary": "Fondatorul Meta, Mark Zuckerberg, și soția sa, Priscilla Chan, au anunțat că aşteaptă al patrulea copil împreună. În viitor, cuplul va aduna trei fiice: Maxima, August, și Aurelia.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 10:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1611287158944-8ea51f26e4fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8M3x8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk2OTc0OTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: little plant / Unsplash",
+    "content": [
+      "Fondatorul companiei Meta, Mark Zuckerberg, și soția sa, Priscilla Chan, au anunțat recent că se pregătesc pentru al patrulea copil. Într-o fotografie publicată, Priscilla Chan apare cu un tricou alb, în timp ce menține o mână pe burtica de gravidă. Priscilla Chan, care este pediatru, a cofondat iniţiativa Biohub cu Zuckerberg, o iniţiativă care se concentrează pe cercetarea în domeniul sănătăţii. Mesajul care însoţește fotografia subliniază drăguța natură a soției lui Zuckerberg, descriind-o ca fiind cea mai drăguță.",
+      "Cuplul a fost părințe al trei fiice: Maxima, în vârstă de 10 ani, August, de 9 ani, și Aurelia, de 3 ani. În luna noiembrie a anului trecut, Zuckerberg a publicat câteva fotografii pe contul său de Instagram, în timpul sărbătorilor de Halloween petrecute alături de Chan și cele trei fiice. În septembrie 2024, Zuckerberg a anunțat pe Instagram că fiica sa, August, a scris propria carte și lucra deja la o continuare. Aceste informații au fost menționate într-un carusel de fotografii care includeau imagini din cartea ei, ilustrate cu ajutorul inteligenței artificiale dezvoltate de Meta.",
+      "Mark Zuckerberg și Priscilla Chan s-au cunoscut în timpul studiilor la Harvard, când amândoi se ocupau de studii. După aproape 10 ani de relație, s-au căsătorit în cadrul unei ceremonii surpriză în aer liber, în luna mai 2012, la reședința lor din Palo Alto, California. Deşi cuplul nu publică prea des fotografii sau detalii despre copiii lor, aceste informații oferă un lucru nou de luat în considerare în privința viaței lor familiale.",
+      "Informează Digi24"
+    ]
+  },
+  {
+    "id": 1796976057854,
+    "category": "Actualitate",
+    "title": "Curtea de Apel suspendă aplicarea ordinului privind carnea de porc",
+    "summary": "Curtea de Apel București a suspendat aplicarea ordinului emis de ministrul Agriculturii privind carnea de porc, care ar fi trebuit să intre în vigoare la 19 decembrie.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 10:00",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Y3VydGVhJTIwZGUlMjBhcGVsJTJDJTIwY2FybmVhJTIwZGUlMjBwb3JjJTJDJTIwb3JkaW51bCUyMG1pbmlzdHJ1fHJvfDB8MHx8fDE3OTY5NzYwNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Tingey Injury Law Firm / Unsplash",
+    "content": [
+      "Curtea de Apel București a luat o decizie importantă, suspendând aplicarea unui ordin emis de ministrul Agriculturii privind condițiile de comercializare a carnei de porc. Această decizie a fost luată în urma unei cereri formulate de Asociația Române a Cărnii (ARC) în contencios administrativ și fiscal, în cadrul cărui dosar a fost conexat cu un alt caz similar deschis de Abatorul Periș. Ordinul, care ar fi trebuit să intre în vigoare la 19 decembrie, stabilește un termen de valabilitate de cel mult opt zile de la sacrificare pentru carnea proaspătă de porc care nu a fost supusă niciunui tratament de conservare.",
+      "Ministrul Agriculturii, Florin Barbu, a declarat joi că măsura nu este una temporară, aplicată doar pentru perioada sărbătorilor de iarnă, ci va rămâne în vigoare. În ceea ce privește principalele prevederi contestate, actul normativ stabilește măsuri sanitare veterinare și pentru siguranța alimentelor aplicabile cărnii de porc proaspete și congelate, cu scopul protejării sănătății publice și prevenirii practicilor care pot induce consumatorii în eroare. Principala prevedere contestată este cea care limitează la opt zile de la sacrificare termenul de valabilitate al cărnii proaspete de porc care nu a fost supusă unui tratament de conservare.",
+      "La termenul din 9 decembrie, Curtea de Apel București a decis conexarea acțiunii formulate de ARC cu dosarul deschis de Abatorul Periș. În soluția pe scurt a instanței, se menționează că „Admite excepția conexității invocată de reclamantă. Conexează prezenta cauză la Dosarul nr. 7736/2/2026”. Dosarul în care Abatorul Periș SA solicită, la rândul său, suspendarea ordinului are termen de judecată vineri, 11 decembrie."
+    ]
+  },
+  {
     "id": 1796975049190,
     "category": "Actualitate",
     "title": "Procesul împotriva ordinului ministrului Agriculturii privind carnea de porc a fost conexat la Curtea de Apel București",
@@ -82,8 +175,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 09:43",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1738190228336-aa4cf73874b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk2OTc0OTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: John Cardamone / Unsplash",
     "content": [

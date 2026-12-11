@@ -402,7 +402,14 @@
         </div>
       </div>
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
-        <p>© 2026 LaOraFixă.ro. Toate drepturile rezervate.</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <p>© 2026 LaOraFixă.ro. Toate drepturile rezervate.</p>
+          <span class="text-petrol-700">•</span>
+          <span id="visitor-counter" class="inline-flex items-center gap-1.5 text-slate-400">
+            <svg class="w-3.5 h-3.5 text-amberpulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+            <strong id="visitor-count-num" class="text-slate-200">...</strong> accesări
+          </span>
+        </div>
         <p>Informațiile sunt sintetizate conform art. 9 lit. c) din Legea nr. 8/1996, cu menționarea sursei primare.</p>
       </div>
     </div>
@@ -441,7 +448,7 @@
       {
         id: 101,
         category: 'Economie',
-        title: 'Investițiile în infrastructura energetica și digitală accelerează ritmul de creștere economică în Europa Centrală',
+        title: 'Investițiile în infrastructura energetică și digitală accelerează ritmul de creștere economică în Europa Centrală',
         summary: 'Proiectele cofinanțate prin fondurile europene de coeziune și mecanismele de redresare susțin modernizarea rețelelor de transport și a capacităților industriale din regiune.',
         author: 'Redacția LaOraFixă',
         time: 'Astăzi, 12:00',
@@ -584,6 +591,7 @@
       renderAll();
       loadDynamicNews();
       checkCookieBanner();
+      updateVisitorCounter();
       setInterval(loadDynamicNews, 300000); // Verifică la fiecare 5 minute
     });
 
@@ -984,6 +992,26 @@
 
     function closeModal() {
       document.getElementById('app-modal').classList.add('hidden');
+    }
+
+    async function updateVisitorCounter() {
+      const countEl = document.getElementById('visitor-count-num');
+      if (!countEl) return;
+      try {
+        const alreadyCounted = sessionStorage.getItem('laorafixa_visited');
+        const endpoint = alreadyCounted
+          ? 'https://api.counterapi.dev/v1/laorafixa-ro/vizite'
+          : 'https://api.counterapi.dev/v1/laorafixa-ro/vizite/up';
+
+        const res = await fetch(endpoint);
+        if (res.ok) {
+          const data = await res.json();
+          countEl.textContent = (data.count || 1).toLocaleString('ro-RO');
+          if (!alreadyCounted) sessionStorage.setItem('laorafixa_visited', '1');
+        }
+      } catch (e) {
+        countEl.textContent = '—';
+      }
     }
   </script>
 </body>

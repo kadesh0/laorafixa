@@ -12,10 +12,10 @@ from bs4 import BeautifulSoup
 import schedule
 
 # ==============================================================================
-# CONFIGURARE LAORAFIXA.RO + OLLAMA LOCAL (100% LIMBA ROMÂNĂ)
+# CONFIGURARE LAORAFIXA.RO + OLLAMA LOCAL (GEMMA 3 12B + DUBLA CORECTURA DOOM3)
 # ==============================================================================
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/chat")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "gemma3:12b")
 
 PEXELS_API_KEY = os.getenv("PEXELS_API_KEY", "")
 UNSPLASH_ACCESS_KEY = os.getenv("UNSPLASH_ACCESS_KEY", "")
@@ -200,7 +200,7 @@ def selecteaza_imagine_articol(cuvinte_cheie_ro, categorie, imagini_folosite):
 
 
 # ==============================================================================
-# RESCRIERE JURNALISTICĂ PRIN OLLAMA LOCAL (EXCLUSIV ÎN LIMBA ROMÂNĂ)
+# RESCRIERE JURNALISTICĂ ÎN 2 PAȘI (REDACTOR + CORECTOR DOOM3)
 # ==============================================================================
 def curata_si_parseaza_json(text_brut):
     curat = re.sub(r"^```(?:json)?\s*|\s*```$", "", text_brut.strip(), flags=re.IGNORECASE)
@@ -215,43 +215,26 @@ def este_text_in_romana(text):
     return are_diacritice or potriviri >= 3
 
 
-def rescrie_cu_ollama(titlu_original, text_brut, sursa):
+def corecteaza_gramatical_ollama(date_articol):
     mesaj_sistem = (
-        "Ești redactor-șef la portalul românesc de știri 'LaOraFixă.ro'. "
-        "Scrii EXCLUSIV în limba română literară, corectă gramatical și cu diacritice (ă, â, î, ș, ț). "
-        "Răspunzi DOAR printr-un obiect JSON valid, fără niciun text suplimentar."
+        "Ești corector profesionist de limba română (conform DOOM3) la publicația LaOraFixă.ro. "
+        "Primești un articol în format JSON și corectezi STRICT greșelile gramaticale, dezacordurile "
+        "(gen, număr, caz — ex: 'doi bărbați' -> 'a doi bărbați'), exprimările traduse forțat din engleză "
+        "și majusculele inutile din titlu. Păstrezi sensul și structura JSON exactă."
     )
 
     mesaj_utilizator = f"""
-Rescrie complet știrea de mai jos EXCLUSIV în limba română, într-un stil jurnalistic profesionist, obiectiv, clar și echidistant.
+Corectează gramatical și stilistic următorul articol în limba română:
 
-REGULI OBLIGATORII:
-1. TOT textul (titlu, rezumat, paragrafe, cuvinte-cheie foto) trebuie să fie 100% în LIMBA ROMÂNĂ, cu diacritice corecte (ă, â, î, ș, ț). Nu folosi limba engleză!
-2. NU copia fraze din textul original. Reformulează integral ideile cu vocabular propriu, ca un jurnalist profesionist.
-3. Creează un titlu nou, clar și informativ (fără titluri senzaționaliste sau clickbait).
-4. Scrie un rezumat (lead) de 1-2 propoziții în limba română.
-5. Redactează corpul articolului sub forma unei liste de 3-4 paragrafe bine structurate în limba română.
-6. În ultimul paragraf, menționează discret sursa informației (ex: "potrivit datelor publicate de {sursa}" sau "informează {sursa}").
-7. Alege UNA dintre aceste categorii exacte: Actualitate, Europa, Economie, Tech & Știință, Cultură, Verde.
-8. În câmpul "cuvinteCheieFoto" scrie 2-3 cuvinte-cheie vizuale în LIMBA ROMÂNĂ pentru căutarea unei fotografii relevante (ex: "parlamentul european bruxelles", "bursă finanțe grafic", "panouri solare energie").
+REGULI DE CORECTURĂ:
+1. Verifică toate acordurile dintre subiect și predicat, respectiv substantiv și adjectiv (ex: 'creșteri nominale', NU 'creșteri nominală').
+2. Verifică folosirea corectă a cazului genitiv-dativ cu 'a', 'al', 'ai', 'ale' (ex: 'fuga a doi bărbați', NU 'fuga doi bărbați').
+3. În câmpul "title", folosește majusculă DOAR la primul cuvânt și la numele proprii (orașe, instituții, persoane). Nu scrie fiecare cuvânt cu literă mare!
+4. Elimină orice cuvânt din altă limbă sau formulare nefirească în română.
+5. Folosește diacriticele românești corecte (ă, â, î, ș, ț).
 
-Returnează STRICT acest format JSON:
-{{
-  "title": "Titlul nou al articolului în limba română",
-  "summary": "Rezumat scurt de 1-2 fraze în limba română",
-  "category": "Una din categoriile valide",
-  "readTime": "3 min",
-  "cuvinteCheieFoto": "două trei cuvinte cheie în română",
-  "content": [
-    "Paragraful 1 în limba română...",
-    "Paragraful 2 în limba română...",
-    "Paragraful 3 în limba română (cu menționarea sursei {sursa})..."
-  ]
-}}
-
-TITLU ORIGINAL: {titlu_original}
-TEXT BRUT:
-{text_brut[:3500]}
+JSON DE CORECTAT:
+{json.dumps(date_articol, ensure_ascii=False, indent=2)}
 """
 
     date_cerere = {
@@ -263,15 +246,76 @@ TEXT BRUT:
         "format": "json",
         "stream": False,
         "options": {
-            "temperature": 0.35,
-            "num_ctx": 4096
+            "temperature": 0.15,
+            "num_ctx": 3072
         }
     }
 
     raspuns = requests.post(OLLAMA_URL, json=date_cerere, timeout=180)
-    raspuns.raise_for_status()
-    continut_brut = raspuns.json()["message"]["content"]
-    date = curata_si_parseaza_json(continut_brut)
+    if raspuns.status_code != 200:
+        raise RuntimeError(f"Ollama Corector ({raspuns.status_code}): {raspuns.text}")
+    return curata_si_parseaza_json(raspuns.json()["message"]["content"])
+
+
+def rescrie_cu_ollama(titlu_original, text_brut, sursa):
+    mesaj_sistem = (
+        "Ești jurnalist senior la portalul românesc de știri 'LaOraFixă.ro'. "
+        "Scrii EXCLUSIV în limba română literară, naturală și corectă gramatical, cu diacritice (ă, â, î, ș, ț). "
+        "Răspunzi DOAR printr-un obiect JSON valid."
+    )
+
+    mesaj_utilizator = f"""
+Rescrie știrea de mai jos într-un stil jurnalistic profesionist, clar și natural în limba română.
+
+REGULI OBLIGATORII:
+1. Gândește și scrie direct în limba română firească (nu traduce structuri din engleză).
+2. Folosește majusculă în titlu DOAR la începutul titlului și la substantivele proprii.
+3. Evită formulările greoaie; preferă propoziții clare, cu acorduri gramaticale impecabile.
+4. NU copia fraze din textul sursă. Reformulează integral ideile.
+5. În ultimul paragraf, menționează discret sursa informației (ex: "potrivit datelor publicate de {sursa}" sau "informează {sursa}").
+6. Alege UNA dintre categoriile exacte: Actualitate, Europa, Economie, Tech & Știință, Cultură, Verde.
+7. În "cuvinteCheieFoto" scrie 2-3 cuvinte simple în română pentru căutarea fotografiei.
+
+Returnează STRICT acest JSON:
+{{
+  "title": "Titlul articolului în română",
+  "summary": "Rezumat scurt de 1-2 fraze în română",
+  "category": "Una din categoriile valide",
+  "readTime": "3 min",
+  "cuvinteCheieFoto": "cuvinte cheie foto",
+  "content": [
+    "Paragraful 1...",
+    "Paragraful 2...",
+    "Paragraful 3 (cu menționarea sursei {sursa})..."
+  ]
+}}
+
+TITLU ORIGINAL: {titlu_original}
+TEXT BRUT:
+{text_brut[:2800]}
+"""
+
+    date_cerere = {
+        "model": OLLAMA_MODEL,
+        "messages": [
+            {"role": "system", "content": mesaj_sistem},
+            {"role": "user", "content": mesaj_utilizator}
+        ],
+        "format": "json",
+        "stream": False,
+        "options": {
+            "temperature": 0.25,
+            "num_ctx": 3072
+        }
+    }
+
+    raspuns = requests.post(OLLAMA_URL, json=date_cerere, timeout=180)
+    if raspuns.status_code != 200:
+        raise RuntimeError(f"Ollama Redactor ({raspuns.status_code}): {raspuns.text}")
+    date_brute = curata_si_parseaza_json(raspuns.json()["message"]["content"])
+
+    # PASUL 2: Corectură gramaticală dedicată (DOOM3)
+    date = corecteaza_gramatical_ollama(date_brute)
 
     categorie = date.get("category", "Actualitate")
     if categorie not in CATEGORII_VALIDE:

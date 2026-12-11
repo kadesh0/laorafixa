@@ -1,5 +1,23 @@
 [
   {
+    "id": 1797030074750,
+    "category": "Actualitate",
+    "title": "Breșă de securitate la furnizor al Ryanair: Datele a peste 500.000 de pasageri compromise",
+    "summary": "Compania aeriană Ryanair a confirmat o breșă de securitate care a afectat datele personale ale a aproximativ 500.000 de pasageri. Incidentul a avut loc în sistemele informatice ale unui furnizor de servicii de plată, APEXX, și nu a implicat informații bancare.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 01:01",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8YXZpb24lMkMlMjBwYXNhZ2VyaSUyQyUyMHNlY3VyaXRhdGV8cm98MHwwfHx8MTc5NzAzMDA3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Rocker Sta / Unsplash",
+    "content": [
+      "Ryanair, cea mai mare companie aeriană europeană după număr de pasageri, a anunțat că datele personale ale a peste 500.000 de clienți au fost compromise în urma unui incident de securitate. Atacul a vizat sistemele informatice ale APEXX, un furnizor de servicii de plată utilizat de companie.",
+      "Printre datele accesate de atacatori se numără numele pasagerilor, datele de contact și numerele de referință ale rezervărilor. Compania a precizat că informațiile bancare și detaliile de plată nu au fost afectate de această breșă.",
+      "Ryanair a menționat că a notificat autoritățile competente în domeniul protecției datelor și a informat pasagerii vizați. APEXX a suspendat temporar procesarea plăților pentru compania aeriană până la remedierea vulnerabilității. Informația a fost preluată de Digi24."
+    ]
+  },
+  {
     "id": 1797026594626,
     "category": "Tech & Știință",
     "title": "OpenAI lansează GPT-6.3 Astra: un model AI mai eficient și puternic",
@@ -79,8 +97,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 00:01",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1611059263765-f57653f3bba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Y2FybmUlMjBwb3JjJTIwbWluaXN0cnV8cm98MHwwfHx8MTc5NzAyNjQ2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: KWON JUNHO / Unsplash",
     "content": [
@@ -1065,24 +1083,6 @@
       "Un incident grav a zguduit Penitenciarul Rahova, unde un deținut în vârstă de 18 ani a fost victima unor agresiuni fizice și sexuale deosebit de violente. Procurorii au informat că trei colegi de celulă, cu vârste cuprinse între 19 și 20 de ani, sunt suspectați de comiterea acestor fapte, manifestând un sadism ieșit din comun, fără un motiv aparent.",
       "Conform anchetatorilor, agresiunile au avut loc în noaptea de 17 spre 18 ianuarie 2026. Deținuții l-au lovit pe tânăr cu pumnii, picioarele și o bâtă din lemn, imobilizându-l și constrângându-l să suporte acte sexuale orale și anale. Victima a necesitat îngrijiri medicale pentru multiple răni, iar experiența a fost descrisă ca un calvar de opt ore, în timpul cărora a fost supus unor tratamente degradante și înjositoare. Agresorii au manifestat o lipsă de empatie și chiar amuzament.",
       "Având în vedere gravitatea faptelor, procurorii au dispus luarea măsurii arestării preventive a celor trei suspecți, aceștia riscând până la 15 ani de închisoare. Cercetările sunt efectuate de Secția 19 Poliție din cadrul Direcției Generale de Poliție a Municipiului București, sub supravegherea procurorului de caz, potrivit informațiilor publicate de Digi24."
-    ]
-  },
-  {
-    "id": 1796986869894,
-    "category": "Economie",
-    "title": "Guvernul alocă 1,4 miliarde de lei pentru achitarea facturilor din programul 'Anghel Saligny'",
-    "summary": "Ministerul Finanțelor a aprobat suplimentarea bugetului pentru Programul 'Anghel Saligny' cu 1,4 miliarde de lei, asigurând plata facturilor înregistrate până la 11 septembrie 2026. Această măsură vizează deblocarea lucrărilor de infrastructură și sprijinirea companiilor din construcții.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 13:01",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1773232806669-24919988ae6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8ZHJ1bXVyaSUyQyUyMGNhbmFsaXphcmUlMkMlMjBjb25zdHJ1YyVDOCU5QmlpfHJvfDB8MHx8fDE3OTY5ODY4Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Filip Chmielecki / Unsplash",
-    "content": [
-      "Guvernul României va aloca o sumă suplimentară de 1,4 miliarde de lei pentru a achita facturile restante în cadrul Programului Național de Investiții 'Anghel Saligny'. Decizia a fost anunțată de ministrul Finanțelor, Alexandru Nazare, care a precizat că proiectul de hotărâre de guvern a fost deja avizat.",
-      "Această alocare vine după ce, anterior, au fost achitate 913 milioane de lei din totalul solicitărilor restante, în valoare de aproximativ 2,31 miliarde de lei, prin redistribuirea resurselor bugetare existente. Ministrul Nazare a subliniat că această măsură nu va afecta suplimentar deficitul bugetar, deoarece se vor utiliza resurse deja prevăzute în bugetul de stat.",
-      "Fondurile vor fi utilizate pentru plata lucrărilor de infrastructură deja executate în diverse localități din țară, inclusiv modernizarea drumurilor locale, construirea de rețele de apă și canalizare și extinderea rețelelor de distribuție a gazelor naturale. Potrivit datelor publicate de Agerpres, ministrul a menționat importanța acestor plăți pentru autoritățile locale și companiile de construcții, contribuind la asigurarea lichidităților necesare pentru a onora obligațiile financiare."
     ]
   }
 ]

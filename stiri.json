@@ -1,5 +1,41 @@
 [
   {
+    "id": 1797202902719,
+    "category": "Actualitate",
+    "title": "Tensiuni în Strâmtoarea Ormuz: Iranul acuză atacuri cu mine navale, SUA infirmă",
+    "summary": "Forțele navale iraniene susțin că cinci petroliere au fost lovite de mine în strâmtoarea Ormuz, provocând incendii și explozii. Departamentul Apărării din SUA infirmă aceste acuzații, asigurând că rutele de tranzit sunt libere.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 01:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1794355028506-9abce474634c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8cGV0cm9saWVyZSUyQyUyMHN0ciVDMyVBMm10b2FyZSUyQyUyMElyYW58cm98MHwwfHx8MTc5NzIwMjkwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Mehrpouya H / Unsplash",
+    "content": [
+      "Tensiunile în Golful Persic s-au intensificat după ce Gărzile Revoluției Iraniene au anunțat că cinci petroliere au fost implicate în incidente cu mine navale în strâmtoarea Ormuz, începând de sâmbătă seara. Conform declarațiilor, incidentele au avut loc în ciuda prezenței avioanelor militare americane care escortau navele.",
+      "Comandamentul Central al SUA (CENTCOM) a respins vehement aceste acuzații, afirmând că forțele americane au curățat rutele principale de tranzit din strâmtoare la începutul anului și că acestea rămân deschise. Departamentul Apărării din SUA a publicat un comunicat prin intermediul platformei X, negând incidentele raportate de Iran.",
+      "Inițial, Gărzile Revoluției au raportat lovirea unui petrolier în partea de est a strâmtorii și a altor două nave în zona insulei Ghannam. Ulterior, au precizat că alte două petroliere au suferit incendii și explozii în nordul insulei Qeshm și în partea de est a strâmtorii Ormuz. De asemenea, Iranul susține că a pierdut o dronă MQ-9 și avertizează navele care nu respectă instrucțiunile de navigație că se vor confrunta cu măsuri de represalii. Informația a fost reluată de Reuters."
+    ]
+  },
+  {
+    "id": 1797202869769,
+    "category": "Verde",
+    "title": "Alge marine: O alternativă naturală la metalele grele din produsele de machiaj",
+    "summary": "Cercetători brazilieni au descoperit o metodă inovatoare de a obține pigmenți naturali din alge marine, oferind o posibilă soluție pentru a înlocui ingredientele sintetice și potențial toxice utilizate în industria cosmetică. Această abordare sustenabilă ar putea reduce impactul asupra mediului și răspunde cererii tot mai mari pentru produse cosmetice ecologice.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 01:01",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1675116731363-c17d957f3444?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8ZW5lcmdpZSUyMHJlZ2VuZXJhYmlsJUM0JTgzJTIwbmF0dXIlQzQlODMlMjBtZWRpdSUyMHN1c3RlbmFiaWxpdGF0ZXxyb3wwfDB8fHwxNzk3MjAyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Zac Wolff / Unsplash",
+    "content": [
+      "Industria cosmetică se confruntă cu provocarea de a reduce dependența de ingrediente sintetice, unele dintre ele putând fi dăunătoare pentru sănătate și pentru mediu. O echipă de cercetători din Brazilia explorează o soluție promițătoare, utilizând algele marine pentru a obține pigmenți naturali.",
+      "Oamenii de știință de la Universitatea Federală din Rio de Janeiro au dezvoltat o metodă de a extrage pigmenți din alge, care pot fi utilizați în producția de cosmetice de machiaj. Această abordare inovatoare se bazează pe capacitatea algelor de a produce o varietate de culori, de la roșu și roz, obținute dintr-un pigment produs de o bacterie marină, până la verde, albastru și maro, extrase din diferite tipuri de microalge și macroalge.",
+      "Profesoara Anita Valle, directoarea Laboratorului de Biochimie și Biotehnologie a Algelor, explică că această inovație deschide noi perspective pentru o industrie care utilizează în prezent materiale sintetice, adesea poluante. Bárbara Lorca, profesoară de farmacie și cosmetologie, subliniază că utilizarea algelor permite dezvoltarea unor ingrediente mai sustenabile și răspunde tendinței pieței către produse ecologice. Produsele sunt în prezent testate în cadrul unor evenimente publice, potrivit informațiilor publicate de Digi24."
+    ]
+  },
+  {
     "id": 1797199302807,
     "category": "Actualitate",
     "title": "Probleme de securitate la Fabrica de Pulberi din Făgăraș: Angajații asigură paza, gunoiul municipal ajunge pe platformă",
@@ -25,8 +61,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 00:01",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8c2FsYXJpaSUyQyUyMGd1dmVybiUyQyUyMG1pbmlzdGVyfHJvfDB8MHx8fDE3OTcxOTkyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: Brett Jordan / Unsplash",
     "content": [
@@ -1050,42 +1086,6 @@
       "Netflix se pregătește să revoluționeze modul în care americanii urmăresc fotbalul, după ce a obținut drepturile de difuzare pentru edițiile din 2030 și 2034 ale Campionatului Mondial de fotbal în Statele Unite ale Americii. Această decizie, luată de FIFA, marchează o schimbare importantă în peisajul transmisiunilor sportive, lăsând în urmă rivali de marcă precum Fox și Amazon.",
       "Anunțul a fost făcut public de Fox, deținătorul actual al drepturilor de difuzare în SUA, care a confirmat că a fost notificată de FIFA cu privire la pierderea licitației. Deși acordul nu a fost încă anunțat oficial de ambele părți, o sursă din cadrul Netflix a confirmat pentru cnn.com că va fi făcut public în curând.",
       "Potrivit informațiilor publicate de HotNews, valoarea contractului ar putea atinge între 3,5 și 4 miliarde de dolari pentru drepturile de difuzare în SUA pentru edițiile din 2030 și 2034. Această achiziție vine în continuarea unei colaborări deja existente între Netflix și FIFA, platforma de streaming deținând drepturile pentru Campionatul Mondial feminin din 2027."
-    ]
-  },
-  {
-    "id": 1797058914381,
-    "category": "Actualitate",
-    "title": "Explozie puternică la o fabrică de muniții din apropierea Belgradului",
-    "summary": "O explozie de amploare a zguduit o fabrică de muniții din Baric, o localitate situată la sud de Belgrad, provocând un incendiu de mari dimensiuni și panică în rândul locuitorilor. Evenimentul a fost surprins de martori oculari, iar imaginile au fost distribuite pe rețelele de socializare.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 09:01",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1580741569354-08feedd159f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8ZXhwbG96aWUlMkMlMjBmYWJyaWMlQzQlODMlMkMlMjBmdW18cm98MHwwfHx8MTc5NzA1ODkxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Jeff Kingma / Unsplash",
-    "content": [
-      "În primele ore ale zilei de 12 decembrie, o explozie puternică a avut loc în zona Baric, la sud de Belgrad, în Serbia. Evenimentul a fost precedat de o primă deflagrație, urmată de alte explozii de intensitate mai mică, conform relatărilor locale.",
-      "Martorii oculari au surprins imagini spectaculoase cu o explozie deosebit de puternică, care a generat un nor de fum dens, în formă de ciupercă, și un incendiu de amploare la locul incidentului. Autoritățile nu au comunicat încă cauzele exploziei, însă se pare că aceasta a avut loc la o fabrică de muniții.",
-      "Potrivit Telegraf.rs, explozia a avut loc în jurul orei 3:30, ora locală, și a stârnit îngrijorare în rândul locuitorilor din zonă."
-    ]
-  },
-  {
-    "id": 1797058887106,
-    "category": "Actualitate",
-    "title": "Cutremur în Serbia, după exploziile devastatoare de lângă Belgrad",
-    "summary": "Un seism de magnitudine 2,9 a fost resimțit în Serbia, la scurt timp după o serie de explozii puternice la o fabrică de armament din apropierea capitalei. Incidentul a lăsat în urmă pagube materiale semnificative și răniți.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 09:01",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1776639289876-2f14c8e25129?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8c2Vpc20lMkMlMjBmYWJyaWMlQzQlODMlMkMlMjBCZWxncmFkfHJvfDB8MHx8fDE3OTcwNTg4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Anton Borzenkov / Unsplash",
-    "content": [
-      "Autoritățile din Serbia au înregistrat sâmbătă dimineața un cutremur cu magnitudinea de 2,9, la doar câteva ore după explozii ample produse la o fabrică de armament situată în apropierea Belgradului. Evenimentele au stârnit îngrijorare și au necesitat intervenția echipelor de urgență.",
-      "Institutul Național de Cercetare-Dezvoltare pentru Fizica Pământului a precizat că seismul a avut loc la ora 04:40, ora României, la o adâncime de 8,5 kilometri, la aproximativ 24 de kilometri sud-vest de Belgrad. Intensitatea cutremurului a fost resimțită în zonele limitrofe.",
-      "Exploziile, care au avut loc în jurul orei 3:30, au avut loc la fabrica de explozibili Prva Iskra din localitatea Barič. Deflagrațiile au provocat distrugeri considerabile, inclusiv prăbușirea unor case și întreruperea alimentării cu energie electrică în anumite localități. Mai mulți oameni au fost răniți, iar investigațiile pentru stabilirea cauzei incidentului sunt în curs de desfășurare. Potrivit Digi24, seismul a fost înregistrat la o oră după primele explozii, însă nu există dovezi care să sugereze o legătură directă între cele două evenimente."
     ]
   }
 ]

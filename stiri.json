@@ -1,5 +1,41 @@
 [
   {
+    "id": 1797199302807,
+    "category": "Actualitate",
+    "title": "Probleme de securitate la Fabrica de Pulberi din Făgăraș: Angajații asigură paza, gunoiul municipal ajunge pe platformă",
+    "summary": "Fabrica de Pulberi din Făgăraș se confruntă cu deficiențe de securitate, inclusiv accesul necontrolat al persoanelor pe platformă și prezența unei groape de gunoi a municipiului. Liderul sindical avertizează asupra vulnerabilităților și a vechimii instalațiilor.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 00:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1594055755386-821354d63635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8ZiVDNCU4M2clQzQlODNyYSVDOCU5OSUyQyUyMGZhYnJpYyVDNCU4MyUyQyUyMG11bmklQzglOUJpZXxyb3wwfDB8fHwxNzk3MTk5MzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Clint Patterson / Unsplash",
+    "content": [
+      "Fabrica de Pulberi din Făgăraș, o unitate strategică pentru producția de muniție, este afectată de probleme de securitate semnificative, conform avertismentelor liderului sindical Lucian Cupu. O preocupare majoră este accesul necontrolat al persoanelor pe platformă, o situație accentuată de prezența unei groape de gunoi a municipiului, unde sunt aduse zilnic cantități considerabile de deșeuri.",
+      "Lucian Cupu a subliniat că, în ciuda măsurilor de securitate, persoane din cartier pot pătrunde pe platformă fără a fi verificate, iar paza este asigurată în mare parte de angajații fabricii, nu de o firmă specializată. Această situație, combinată cu vechimea instalațiilor, datând din anii '70-'80, și programul de lucru solicitant, creează vulnerabilități considerabile.",
+      "În contextul incidentelor recente din Europa și al exploziei de la fabrica de explozivi Prva Iskra din Serbia, unde cel puțin 13 persoane au murit, președintele Klaus Iohannis a confirmat reevaluarea și întărirea măsurilor de securitate în fabricile de armament din România. Informațiile au fost publicate de G4Media."
+    ]
+  },
+  {
+    "id": 1797199270046,
+    "category": "Economie",
+    "title": "Legea salarizării va fi implementată treptat începând cu 2028, anunță ministrul Muncii",
+    "summary": "Ministrul Muncii, Florin Manole, a indicat că implementarea legii salarizării este prevăzută să înceapă în 2028, într-un proces etapizat, pentru a răspunde așteptărilor din diverse sectoare, precum educația. Proiectul bugetului pe 2027 va fi transmis Parlamentului în curând.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 00:01",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8c2FsYXJpaSUyQyUyMGd1dmVybiUyQyUyMG1pbmlzdGVyfHJvfDB8MHx8fDE3OTcxOTkyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Brett Jordan / Unsplash",
+    "content": [
+      "Ministrul Muncii, Florin Manole, a afirmat că guvernul preconizează ca legea salarizării să intre în vigoare treptat, începând cu 1 ianuarie 2028. Această decizie vizează o implementare mai eficientă, luând în considerare așteptările ridicate din diferite domenii, inclusiv sistemul de educație.",
+      "Conform programului de guvernare, procesul de elaborare a legii salarizării ar trebui finalizat până în 2027, perioadă în care se vor purta discuții cu sindicatele și patronatele. Ministrul Manole a subliniat importanța unui proiect care să valorifice progresele deja realizate în discuțiile cu partenerii sociali.",
+      "În discuții suplimentare, programate pentru următoarele zile, vor fi abordate și aspecte legate de salariul minim, iar decizia finală va fi luată în cadrul Consiliului Național Tripartit. De asemenea, proiectul bugetului pe 2027 urmează să fie transmis Parlamentului în săptămânile următoare, informează Digi24."
+    ]
+  },
+  {
     "id": 1797195804794,
     "category": "Actualitate",
     "title": "UDMR: Necesitatea unui nou contract social cu comunitatea maghiară din Transilvania",
@@ -79,8 +115,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 23:01",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1611287158944-8ea51f26e4fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8NHx8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk3MTY0MzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: little plant / Unsplash",
     "content": [
@@ -1050,42 +1086,6 @@
       "Autoritățile din Serbia au înregistrat sâmbătă dimineața un cutremur cu magnitudinea de 2,9, la doar câteva ore după explozii ample produse la o fabrică de armament situată în apropierea Belgradului. Evenimentele au stârnit îngrijorare și au necesitat intervenția echipelor de urgență.",
       "Institutul Național de Cercetare-Dezvoltare pentru Fizica Pământului a precizat că seismul a avut loc la ora 04:40, ora României, la o adâncime de 8,5 kilometri, la aproximativ 24 de kilometri sud-vest de Belgrad. Intensitatea cutremurului a fost resimțită în zonele limitrofe.",
       "Exploziile, care au avut loc în jurul orei 3:30, au avut loc la fabrica de explozibili Prva Iskra din localitatea Barič. Deflagrațiile au provocat distrugeri considerabile, inclusiv prăbușirea unor case și întreruperea alimentării cu energie electrică în anumite localități. Mai mulți oameni au fost răniți, iar investigațiile pentru stabilirea cauzei incidentului sunt în curs de desfășurare. Potrivit Digi24, seismul a fost înregistrat la o oră după primele explozii, însă nu există dovezi care să sugereze o legătură directă între cele două evenimente."
-    ]
-  },
-  {
-    "id": 1797058854477,
-    "category": "Cultură",
-    "title": "Sfântul Spiridon, sărbătorit de credincioși pe 12 decembrie",
-    "summary": "Biserica Ortodoxă îl sărbătorește pe Sfântul Ierarh Spiridon, făcătorul de minuni, în data de 12 decembrie. Viața sa, marcată de smerenie și fapte bune, l-a propulsat spre a deveni un simbol al credinței și al vindecării.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 09:00",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1637578035851-c5b169722de1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8Mnx8Y3VsdHVyJUM0JTgzJTIwbXV6ZXUlMjB0ZWF0cnUlMjBhcnQlQzQlODN8cm98MHwwfHx8MTc5Njk3NTAxOHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: redcharlie / Unsplash",
-    "content": [
-      "În data de 12 decembrie, credincioșii ortodocși, greco-catolici și romano-catolici sărbătoresc diferite evenimente religioase. Printre acestea, o importanță deosebită o are prăznirea Sfântului Ierarh Spiridon, episcopul Trimitundei, un făcător de minuni venerat în întreaga lume ortodoxă.",
-      "Sfântul Spiridon s-a născut în Cipru, în jurul anului 270, și a trăit o viață dedicată lui Dumnezeu, caracterizată de bunătate, smerenie și ajutorarea celor nevoiași. După pierderea soției, a dedicat timpul său faptelor bune, ajutând străinii și vindecând bolnavi cu ajutorul harului divin.",
-      "A fost ales episcop al cetății Trimitundei și a participat la Sinodul I Ecumenic de la Niceea, unde a apărat cu fermitate credința în dumnezeirea lui Iisus Hristos. Cuvintele sale puternice și gesturile sale minunate au lăsat o amprentă profundă asupra participanților, demonstrând puterea credinței și a rugăciunii. Potrivit datelor publicate de Agerpres, Sfântul Spiridon este considerat un simbol al credinței și al milostiviei."
-    ]
-  },
-  {
-    "id": 1797055424567,
-    "category": "Europa",
-    "title": "Marine Le Pen Refuză să Învețe Limba Engleză, Revizuind o Tradiție Diplomatică Franceză",
-    "summary": "Liderul extremei drepte din Franța, Marine Le Pen, a declarat că nu are intenția de a învăța limba engleză, reafirmând o atitudine naționalistă care amintește de gesturile anterioare ale unor președinți francezi. Această poziție ridică întrebări cu privire la capacitatea unui președinte care nu vorbește engleza de a se descurca eficient în cadrul unor forumuri internaționale importante.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 08:03",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1594811815859-c354d5afc3dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8Mnx8dW5pdW5lYSUyMGV1cm9wZWFuJUM0JTgzJTIwYnJ1eGVsbGVzJTIwYXJoaXRlY3R1ciVDNCU4M3xyb3wwfDB8fHwxNzk2OTc5NzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Guillaume Périgois / Unsplash",
-    "content": [
-      "Liderul Adunării Naționale din Franța, Marine Le Pen, a stârnit controverse prin declarația sa conform căreia nu intenționează să învețe limba engleză, o atitudine care se înscrie într-o tradiție mai veche a diplomației franceze. Această poziție reflectă o rezistență față de influența limbii engleze în mediul internațional.",
-      "Refuzul lui Le Pen vine la pachet cu amintirea gesturilor simbolice ale unor președinți francezi anteriori. Jacques Chirac a părăsit chiar un summit al Uniunii Europene din Bruxelles, în semn de protest față de utilizarea limbii engleze în cadrul discuțiilor, considerând-o o impunere culturală. Declarația candidatului Adunării Naționale a fost făcută într-un interviu pentru podcastul jurnalistului Jean-Jacques Bourdin.",
-      "În contrast cu poziția lui Le Pen, Jordan Bardella, președintele Adunării Naționale și potențial viitor prim-ministru în cazul victoriei lui Le Pen, urmează cursuri de engleză. Această discrepanță subliniază tensiunea dintre o viziune naționalistă și necesitatea adaptării la contextul global. Experți în diplomație franceză susțin că o astfel de atitudine reflectă o dorință de a reafirma măreția Franței prin apărarea limbii sale, considerând că globalizarea ar trebui să se adapteze la Franța, nu invers. Potrivit datelor publicate de G4Media."
     ]
   }
 ]

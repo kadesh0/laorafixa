@@ -1,5 +1,23 @@
 [
   {
+    "id": 1797220867999,
+    "category": "Actualitate",
+    "title": "Cutremur devastator în nord-vestul Chinei: Zeci de morți și provocări în operațiunile de salvare",
+    "summary": "Un cutremur de 5,8 grade a zguduit provincia Gansu din China, provocând zeci de decese și numeroase răniri. Condițiile meteorologice dificile îngreunează eforturile de salvare ale autorităților.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 06:01",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1601263123642-d24fbbd8099c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Y3V0cmVtdXIlMkMlMjBDaGluYSUyQyUyMHNhbHZhcmV8cm98MHwwfHx8MTc5NzIyMDg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Ajay Karpur / Unsplash",
+    "content": [
+      "Un puternic cutremur cu magnitudinea de 5,8 grade a lovit provincia Gansu, din nord-vestul Chinei, cauzând bilanțuri tragice de vieți pierdute și numeroase răniri. Seismul, care a avut loc luni dimineață, a zguduit comitatul Huining, din orașul Baiyin, la ora locală 05:13.",
+      "Autoritățile chineze au mobilizat sute de echipe de intervenție, însă ninsoarea abundentă și drumurile înghețate complică semnificativ operațiunile de căutare și salvare. Primele informații indică faptul că unele persoane sunt încă blocate în casele lor, în timp ce altele au fost extrase de sub dărâmături.",
+      "Potrivit informațiilor publicate de HotNews, bilanțul deceselor a ajuns la 39, dintre care 37 au fost înregistrate în comitatul Huining, epicentrul seismului, iar două în comitatul Xiji, situat la aproximativ 37 de kilometri distanță. Peste 60 de persoane au fost rănite, iar eforturile de a oferi asistență medicală și adăpost supraviețuitorilor continuă în condiții meteorologice extreme."
+    ]
+  },
+  {
     "id": 1797206474339,
     "category": "Actualitate",
     "title": "Premierul britanic Andy Burnham promite să condamne invazia Rusiei în Ucraina la summitul G20",
@@ -25,8 +43,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 02:00",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1578973615934-8d9cdb0792b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Q2FuYWRhJTJDJTIwTWFydGluJTJDJTIwcHJpbS1taW5pc3RydXxyb3wwfDB8fHwxNzk3MjA2NDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: Jason Hafso / Unsplash",
     "content": [
@@ -1065,24 +1083,6 @@
       "Unul dintre cofondatorii Anthropic, companie specializată în inteligență artificială, a inițiat o acțiune filantropică de amploare, donând acțiuni din participația sa personală către aproape 20 de milioane de copii americani. Tom Brown, alături de soția sa, Michelle, a făcut publică această donație prin intermediul conturilor de investiții Trump Accounts.",
       "Fiecare copil născut între 2022 și 2026 va primi o acțiune, o inițiativă care se aliniază cu tendința tot mai mare a miliardarilor de a sprijini programe de acest fel. Valoarea totală a donației este estimată la aproximativ 2,4 miliarde de dolari, ținând cont de cotația actuală a acțiunilor Anthropic.",
       "Această donație, anunțată inițial în noiembrie de Secretarul american al Trezoreriei, Scott Bessent, se înscrie într-un context de relații tensionate între Anthropic și administrația Trump, legate de modelele de inteligență artificială ale companiei. Tom Brown a jucat un rol crucial în detensionarea acestor relații, coordonând negocieri importante cu Departamentul Comerțului. Informația a fost preluată de Digi24."
-    ]
-  },
-  {
-    "id": 1797062478641,
-    "category": "Actualitate",
-    "title": "USR acuză PSD de atacuri la adresa Comisiei de la Veneția",
-    "summary": "USR critică vehement PSD pentru reacțiile sale față de recomandările Comisiei de la Veneția privind legea care a dus la pierderea mandatului de primar al lui Dominic Fritz, acuzând social-democrații de ipocrizie și de încercarea de a submina instituții europene.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 10:01",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8UGFybGFtZW50JTJDJTIwcG9saXRpY2llbmklMkMlMjBkZXpiYXRlcmV8cm98MHwwfHx8MTc5NzA2MjQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Marco Oriolesi / Unsplash",
-    "content": [
-      "USR a lansat o critică dură la adresa Partidului Social Democrat, acuzându-l că atacă instituțiile europene, în special Comisia de la Veneția, după ce aceasta a solicitat revizuirea unei legi considerate controversate.",
-      "Conform comunicatului USR, reacția PSD demonstrează o lipsă de acceptare a verdictului experților europeni, sugerând că social-democrații încearcă să controleze instituții independente. Partidul cere PSD să își asume greșeala și să modifice legislația în Parlament.",
-      "Potrivit Digi24, USR a subliniat că ministrul Justiției, Radu Marinescu, a participat la dezbateri cu Comisia de la Veneția, iar reacțiile ulterioare ale PSD denotă o tentativă de a discredita raportul unanim al experților. USR a mai adăugat că PSD se prezintă drept proeuropean în Uniunea Europeană, dar atacă instituțiile europene în România, adoptând o retorică similară cu cea a partidelor extremiste."
     ]
   }
 ]

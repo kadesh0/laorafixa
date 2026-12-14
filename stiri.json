@@ -1,5 +1,41 @@
 [
   {
+    "id": 1797206474339,
+    "category": "Actualitate",
+    "title": "Premierul britanic Andy Burnham promite să condamne invazia Rusiei în Ucraina la summitul G20",
+    "summary": "Premierul britanic Andy Burnham a anunțat că va condamna public acțiunea militară a Rusiei în Ucraina în cadrul summitului G20, chiar dacă președintele rus Vladimir Putin participă la eveniment. Decizia vine în contextul sprijinului constant oferit de Marea Britanie Ucrainei.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 02:01",
+    "readTime": "3 min",
+    "featured": false,
+    "breaking": false,
+    "image": "https://images.unsplash.com/photo-1613441589134-3fc7f95a3e16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8N3x8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk3MTY0MzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Aidan Tottori / Unsplash",
+    "content": [
+      "Premierul britanic, Andy Burnham, a declarat că va profita de summitul G20 pentru a reafirma sprijinul ferm al Marii Britanii față de Ucraina și președintele Volodimir Zelenski, în ciuda faptului că acesta din urmă nu a fost invitat la eveniment.",
+      "Într-o declarație făcută în drum spre Miami, Burnham a precizat că va rămâne în sală în cazul în care președintele Putin se va conecta la reuniune, pentru a condamna fără echivoc invazia rusă și a solicita un armistițiu imediat. El a argumentat că o astfel de acțiune ar fi un gest mai puternic decât părăsirea încăperii, oferind ocazia de a informa și populația rusă despre pierderile suferite în conflict.",
+      "Marea Britanie a fost un susținător vocal al Ucrainei, iar premierul Burnham s-a angajat să transmită argumentele președintelui Zelenski la summit. Potrivit Digi24, Burnham a subliniat, de asemenea, că negocierile de pace ar trebui să aibă loc pe un teritoriu neutru."
+    ]
+  },
+  {
+    "id": 1797206444074,
+    "category": "Actualitate",
+    "title": "Fostul prim-ministru canadian Paul Martin a decedat la vârsta de 88 de ani",
+    "summary": "Paul Martin, care a condus Canada între 2003 și 2006, după o lungă perioadă ca minist al finanțelor, a murit la vârsta de 88 de ani. Decesul a fost confirmat de actualul șef al guvernului canadian.",
+    "author": "Redacția LaOraFixă",
+    "time": "Astăzi, 02:00",
+    "readTime": "3 min",
+    "featured": true,
+    "breaking": true,
+    "image": "https://images.unsplash.com/photo-1578973615934-8d9cdb0792b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Q2FuYWRhJTJDJTIwTWFydGluJTJDJTIwcHJpbS1taW5pc3RydXxyb3wwfDB8fHwxNzk3MjA2NDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageCredit": "Foto: Jason Hafso / Unsplash",
+    "content": [
+      "Paul Martin, personalitate marcantă a politicii canadiene, a încetat din viață la vârsta de 88 de ani. Acesta a ocupat funcția de prim-ministru între anii 2003 și 2006, succedându-i lui Jean Chrétien, după ce a deținut portofoliul de minist al finanțelor timp de aproape un deceniu.",
+      "Știrea a fost confirmată de actualul șef al guvernului de la Ottawa, Mark Carney, într-o declarație publică. Paul Martin a lăsat o amprentă semnificativă asupra economiei canadiene, implementând politici fiscale importante în perioada în care a fost minist al finanțelor.",
+      "Moartea fostului prim-ministru a stârnit reacții de condoleanțe din partea politicienilor și a personalităților publice din Canada și din întreaga lume. Paul Martin rămâne o figură importantă în istoria recentă a Canadei, amintit pentru contribuțiile sale la dezvoltarea țării. Informația a fost reluată de Agerpres."
+    ]
+  },
+  {
     "id": 1797202902719,
     "category": "Actualitate",
     "title": "Tensiuni în Strâmtoarea Ormuz: Iranul acuză atacuri cu mine navale, SUA infirmă",
@@ -25,8 +61,8 @@
     "author": "Redacția LaOraFixă",
     "time": "Astăzi, 01:01",
     "readTime": "3 min",
-    "featured": true,
-    "breaking": true,
+    "featured": false,
+    "breaking": false,
     "image": "https://images.unsplash.com/photo-1675116731363-c17d957f3444?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8ZW5lcmdpZSUyMHJlZ2VuZXJhYmlsJUM0JTgzJTIwbmF0dXIlQzQlODMlMjBtZWRpdSUyMHN1c3RlbmFiaWxpdGF0ZXxyb3wwfDB8fHwxNzk3MjAyODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageCredit": "Foto: Zac Wolff / Unsplash",
     "content": [
@@ -1047,45 +1083,6 @@
       "USR a lansat o critică dură la adresa Partidului Social Democrat, acuzându-l că atacă instituțiile europene, în special Comisia de la Veneția, după ce aceasta a solicitat revizuirea unei legi considerate controversate.",
       "Conform comunicatului USR, reacția PSD demonstrează o lipsă de acceptare a verdictului experților europeni, sugerând că social-democrații încearcă să controleze instituții independente. Partidul cere PSD să își asume greșeala și să modifice legislația în Parlament.",
       "Potrivit Digi24, USR a subliniat că ministrul Justiției, Radu Marinescu, a participat la dezbateri cu Comisia de la Veneția, iar reacțiile ulterioare ale PSD denotă o tentativă de a discredita raportul unanim al experților. USR a mai adăugat că PSD se prezintă drept proeuropean în Uniunea Europeană, dar atacă instituțiile europene în România, adoptând o retorică similară cu cea a partidelor extremiste."
-    ]
-  },
-  {
-    "id": 1797058991576,
-    "category": "Actualitate",
-    "title": "Weekend Vibrant în București: Târguri de Crăciun, Concerte și Descoperiri Culinare",
-    "summary": "Bucureștiul oferă o gamă largă de evenimente pentru acest weekend, de la târguri de Crăciun cu produse locale până la concerte diverse și o nouă experiență culinară vietnameză autentică. Iată o selecție a celor mai interesante propuneri pentru petrecerea celor două zile libere.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 09:03",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1706209015879-06c839635494?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8MXx8Q3IlQzQlODNjaXVuJTJDJTIwdCVDMyVBMnJnJTJDJTIwQnVjdXJlJUM4JTk5dGl8cm98MHwwfHx8MTc5NzA1ODk5MXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: Mircea Solomiea / Unsplash",
-    "content": [
-      "Weekendul 12-14 decembrie aduce o atmosferă festivă și o varietate de evenimente în București, adresate tuturor gusturilor. Indiferent dacă sunteți în căutarea cadourilor perfecte sau doriți să vă bucurați de o experiență culinară nouă, capitala are multe de oferit.",
-      "Pentru cei care doresc să se bucure de spiritul Crăciunului, Throwback Coffee and Stories (Petre Herescu 26) a creat o atmosferă deosebită, cu decorațiuni impresionante atât în interior, cât și în curte. Localul este un cadru ideal pentru a surprinde momente speciale și a le împărtăși pe rețelele sociale.",
-      "Pasionații de gastronomie sunt invitați să descopere Viet Soul (bulevardul Dacia 87), un restaurant vietnamez autentic, descris de critici drept „mic, dar cu inima mare”. Recenziile laudă atmosfera primitoare, personalul amabil și preparatele delicioase, de la aperitive tradiționale până la supe Pho și feluri principale cu vită în sos de piper.",
-      "Casa Eliad găzduiește, în 12 și 13 decembrie, Târgul de frumos #deCrăciun, un eveniment cu intrare liberă, unde creatori locali prezintă obiecte unicat, realizate manual sau în serii limitate. Vizitatorii vor găsi ceramică, bijuterii, accesorii, textile și produse cosmetice, oferind astfel o alternativă la cadourile convenționale.",
-      "Un alt târg de Crăciun, „The Art of Giving”, va avea loc la Common House Bucharest, reunind 32 de branduri locale cu produse handmade, bijuterii, accesorii și obiecte decorative. Evenimentul include și o zonă de cafea de specialitate și sesiuni foto tematice, pe care participanții sunt încurajați să le rezerve în avans.",
-      "Pe lângă târguri, Bucureștiul găzduiește și o serie de concerte, inclusiv o apariție a Andrei la Sala Palatului, precum și alte evenimente muzicale diverse, potrivit informațiilor publicate de HotNews."
-    ]
-  },
-  {
-    "id": 1797058946800,
-    "category": "Actualitate",
-    "title": "Mondialul de Fotbal va Ajunge pe Netflix în Statele Unite",
-    "summary": "Netflix a câștigat drepturile de difuzare pentru Campionatul Mondial de fotbal din 2030 și 2034 în Statele Unite, într-o mutare semnificativă pentru viitorul transmisiunilor sportive. Decizia marchează o schimbare majoră în modul în care publicul american va urmări evenimentul.",
-    "author": "Redacția LaOraFixă",
-    "time": "Astăzi, 09:02",
-    "readTime": "3 min",
-    "featured": false,
-    "breaking": false,
-    "image": "https://images.unsplash.com/photo-1583774139366-a903e7bc5236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5NTg0fDB8MXxzZWFyY2h8Nnx8JUM4JTk5dGlyaSUyMGFjdHVhbGl0YXRlJTIwb3JhJUM4JTk5JTIwcHJlcyVDNCU4M3xyb3wwfDB8fHwxNzk2OTc0OTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageCredit": "Foto: visuals / Unsplash",
-    "content": [
-      "Netflix se pregătește să revoluționeze modul în care americanii urmăresc fotbalul, după ce a obținut drepturile de difuzare pentru edițiile din 2030 și 2034 ale Campionatului Mondial de fotbal în Statele Unite ale Americii. Această decizie, luată de FIFA, marchează o schimbare importantă în peisajul transmisiunilor sportive, lăsând în urmă rivali de marcă precum Fox și Amazon.",
-      "Anunțul a fost făcut public de Fox, deținătorul actual al drepturilor de difuzare în SUA, care a confirmat că a fost notificată de FIFA cu privire la pierderea licitației. Deși acordul nu a fost încă anunțat oficial de ambele părți, o sursă din cadrul Netflix a confirmat pentru cnn.com că va fi făcut public în curând.",
-      "Potrivit informațiilor publicate de HotNews, valoarea contractului ar putea atinge între 3,5 și 4 miliarde de dolari pentru drepturile de difuzare în SUA pentru edițiile din 2030 și 2034. Această achiziție vine în continuarea unei colaborări deja existente între Netflix și FIFA, platforma de streaming deținând drepturile pentru Campionatul Mondial feminin din 2027."
     ]
   }
 ]
